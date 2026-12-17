@@ -1,0 +1,22 @@
+.news {
+	font-family: Tahoma;
+	font-size: 11px;
+	color: #6A7063;
+	text-align: justify;
+	}
+
+a:link {
+	color: #6A7063;
+}
+a:hover {
+	color: #6A7063;
+}
+a:visited {
+
+	color: #6A7063;
+}
+a:active {
+
+
+	color: #6A7063;
+}

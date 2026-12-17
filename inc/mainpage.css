@@ -1,0 +1,28 @@
+.icerik {
+	font-family: Tahoma;
+	font-size: 11px;
+	color: #6A7063;
+	text-align: justify;
+
+}
+
+body {
+	background-attachment: fixed;
+	background-image: url(../img/mainbg.jpg);
+}
+
+a:link {
+	color: #6A7063;
+}
+a:hover {
+	color: #6A7063;
+}
+a:visited {
+
+	color: #6A7063;
+}
+a:active {
+
+
+	color: #6A7063;
+}
