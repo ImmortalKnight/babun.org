@@ -52,16 +52,118 @@
     resetTimer();
   }
 
-  // 2. Archival HTML5 Video Modal Player
+  // 2. Archival HTML5 Video Modal Player + 3-Track Subtitles (off by default)
   var modal = document.getElementById('babun-modal');
   var modalTitle = document.getElementById('babun-modal-title');
   var modalVideo = document.getElementById('babun-modal-video');
   var modalDl = document.getElementById('babun-modal-download');
+  var modalFooter = modal ? modal.querySelector('.babun-modal-footer') : null;
+
+  var SUBTITLED_DUBS = {
+    ayi: 1, babam: 1, bakkal: 1, basvuru: 1,
+    ciftlik: 1, cuzdan: 1, dede: 1, dost: 1,
+    durak: 1, film: 1, gokdelen: 1, istek: 1,
+    korku: 1, kurbaga: 1, tayin: 1, yazlik: 1
+  };
+  var SUB_TRACKS = [
+    { key: 'tr',      srclang: 'tr', label: 'Türkçe',             pill: 'Türkçe' },
+    { key: 'en-gag',  srclang: 'en', label: 'English',            pill: 'English' },
+    { key: 'en-orig', srclang: 'en', label: 'English (Original)', pill: 'English (Original)' }
+  ];
+
+  var subBar = null;
+  if (modalFooter) {
+    subBar = document.createElement('div');
+    subBar.className = 'babun-sub-pills';
+    subBar.style.display = 'none';
+    modalFooter.insertBefore(subBar, modalFooter.firstChild);
+  }
+
+  function clearTracks() {
+    if (!modalVideo) return;
+    Array.prototype.slice.call(modalVideo.querySelectorAll('track')).forEach(function (t) {
+      t.remove();
+    });
+    if (subBar) {
+      subBar.innerHTML = '';
+      subBar.style.display = 'none';
+    }
+  }
+
+  function syncSubPills() {
+    if (!subBar || !modalVideo) return;
+    var activeKey = 'off';
+    var tracks = modalVideo.textTracks;
+    for (var i = 0; i < tracks.length; i++) {
+      if (tracks[i].mode === 'showing') {
+        activeKey = SUB_TRACKS[i] ? SUB_TRACKS[i].key : 'off';
+        break;
+      }
+    }
+    Array.prototype.forEach.call(subBar.querySelectorAll('.babun-sub-pill'), function (btn) {
+      btn.classList.toggle('is-active', btn.getAttribute('data-sub') === activeKey);
+    });
+  }
+
+  function selectSubTrack(key) {
+    if (!modalVideo) return;
+    var tracks = modalVideo.textTracks;
+    for (var i = 0; i < tracks.length; i++) {
+      var trackKey = SUB_TRACKS[i] ? SUB_TRACKS[i].key : '';
+      tracks[i].mode = (key !== 'off' && trackKey === key) ? 'showing' : 'disabled';
+    }
+    syncSubPills();
+  }
+
+  function attachSubtitles(src) {
+    clearTracks();
+    var m = /videos\/([a-z0-9_-]+)\.webm$/i.exec(src || '');
+    if (!m || !SUBTITLED_DUBS[m[1].toLowerCase()]) return;
+    var dubId = m[1].toLowerCase();
+
+    SUB_TRACKS.forEach(function (spec) {
+      var tr = document.createElement('track');
+      tr.kind = 'subtitles';
+      tr.srclang = spec.srclang;
+      tr.label = spec.label;
+      tr.src = 'subtitles/' + dubId + '.' + spec.key + '.vtt';
+      modalVideo.appendChild(tr);
+    });
+
+    // Ensure all tracks start disabled (off by default)
+    for (var i = 0; i < modalVideo.textTracks.length; i++) {
+      modalVideo.textTracks[i].mode = 'disabled';
+    }
+
+    if (subBar) {
+      var lbl = document.createElement('span');
+      lbl.className = 'babun-sub-label';
+      lbl.textContent = 'Altyazı:';
+      subBar.appendChild(lbl);
+
+      var opts = [{ key: 'off', pill: 'Kapalı' }].concat(SUB_TRACKS);
+      opts.forEach(function (opt) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'babun-sub-pill' + (opt.key === 'off' ? ' is-active' : '');
+        btn.setAttribute('data-sub', opt.key);
+        btn.textContent = opt.pill;
+        btn.addEventListener('click', function () { selectSubTrack(opt.key); });
+        subBar.appendChild(btn);
+      });
+      subBar.style.display = 'flex';
+    }
+  }
+
+  if (modalVideo && modalVideo.textTracks) {
+    modalVideo.textTracks.addEventListener('change', syncSubPills);
+  }
 
   function openVideo(src, title) {
     if (!modal || !modalVideo) return;
     modalTitle.textContent = title || 'VIDEO';
     modalVideo.src = src;
+    attachSubtitles(src);
     modalDl.href = src;
     modalDl.setAttribute('download', src.split('/').pop());
     modal.classList.add('is-open');
@@ -72,6 +174,7 @@
   function closeVideo() {
     if (!modal || !modalVideo) return;
     modalVideo.pause();
+    clearTracks();
     modalVideo.removeAttribute('src');
     modalVideo.load();
     modal.classList.remove('is-open');
