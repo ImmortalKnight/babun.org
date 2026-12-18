@@ -1,0 +1,4088 @@
+{
+  "generatedAt": "2026-12-18T22:42:10.723Z",
+  "showcase": [
+    {
+      "title": "Hakimiyet",
+      "kind": "film",
+      "id": "8",
+      "img": "../img/shortsPics/hakimiyet.jpg",
+      "subtitleTr": "Bilimkurgu Kısa Film · 2092",
+      "subtitleEn": "Sci-Fi Short Film · 2092",
+      "hdImg": "thumbs/vid-hakimiyet-tr.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/hakimiyet-tr.webm"
+    },
+    {
+      "title": "Bellydance of the Bumblebee",
+      "kind": "work",
+      "id": "4",
+      "img": "../img/icons/bumblebee_indir.jpg",
+      "subtitleTr": "Mesut Uğurel · Müzik Klibi",
+      "subtitleEn": "Mesut Uğurel · Music Video",
+      "hdImg": "../img/icons/bumblebee_indir.jpg",
+      "hasVideo": false,
+      "primaryVideo": null
+    },
+    {
+      "title": "Fidye",
+      "kind": "film",
+      "id": "5",
+      "img": "../img/shortsPics/fidye.jpg",
+      "subtitleTr": "Kısa Film · Aksiyon / Gerilim",
+      "subtitleEn": "Short Film · Action / Thriller",
+      "hdImg": "thumbs/vid-fidye-tr.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/fidye-tr.webm"
+    },
+    {
+      "title": "Anima — El Kadar Bir Kız",
+      "kind": "work",
+      "id": "1",
+      "img": "../img/shortsPics/elkadar.jpg",
+      "subtitleTr": "Müzik Klibi · Post Prodüksiyon",
+      "subtitleEn": "Music Video · Post Production",
+      "hdImg": "../img/shortsPics/elkadar.jpg",
+      "hasVideo": false,
+      "primaryVideo": null
+    },
+    {
+      "title": "Lady X — Bölüm 12",
+      "kind": "film",
+      "id": "2",
+      "img": "../img/shortsPics/ladyx.jpg",
+      "subtitleTr": "Kısa Film · Aksiyon",
+      "subtitleEn": "Short Film · Action",
+      "hdImg": "../img/shortsPics/ladyx.jpg",
+      "hasVideo": false,
+      "primaryVideo": null
+    },
+    {
+      "title": "Kurnaz — Çiçek",
+      "kind": "work",
+      "id": "8",
+      "img": "../img/shortsPics/cicek.jpg",
+      "subtitleTr": "Müzik Klibi · Post Prodüksiyon",
+      "subtitleEn": "Music Video · Post Production",
+      "hdImg": "thumbs/vid-cicek-tr.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/cicek-tr.webm"
+    },
+    {
+      "title": "Eject",
+      "kind": "film",
+      "id": "3",
+      "img": "../img/shortsPics/eject.jpg",
+      "subtitleTr": "Kısa Film",
+      "subtitleEn": "Short Film",
+      "hdImg": "../img/shortsPics/eject.jpg",
+      "hasVideo": false,
+      "primaryVideo": null
+    },
+    {
+      "title": "Leke",
+      "kind": "film",
+      "id": "6",
+      "img": "../img/shortsPics/leke.jpg",
+      "subtitleTr": "Kısa Film",
+      "subtitleEn": "Short Film",
+      "hdImg": "../img/shortsPics/leke.jpg",
+      "hasVideo": false,
+      "primaryVideo": null
+    },
+    {
+      "title": "Ekip 42",
+      "kind": "film",
+      "id": "4",
+      "img": "../img/shortsPics/ekip42.jpg",
+      "subtitleTr": "Fantastik Aksiyon + 30 dk Belgesel",
+      "subtitleEn": "Fantasy Action + 30m Documentary",
+      "hdImg": "thumbs/vid-ekip42-tr.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/ekip42-tr.webm"
+    },
+    {
+      "title": "Patina",
+      "kind": "film",
+      "id": "12",
+      "img": "../img/shortsPics/patina.jpg",
+      "subtitleTr": "İstanbul Mimari Belgesel / Klip (HD)",
+      "subtitleEn": "Istanbul Architecture Short (HD)",
+      "hdImg": "thumbs/vid-patina.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/patina.webm"
+    }
+  ],
+  "shortFilms": [
+    {
+      "id": "12",
+      "type": "film",
+      "title": "PATINA",
+      "genre": "Belgesel/Muzik Klibi",
+      "director": "Alican Serbest / Can Tanyeli",
+      "length": "4' 57''",
+      "wip": false,
+      "icon": "../img/icons/patina_indir.jpg",
+      "heroImg": "../img/shortsPics/patina.jpg",
+      "poster": "thumbs/vid-patina.jpg",
+      "synopsisTr": "Istanbul'un dort bir kosesinden mimari yapilari bir muzik videosu estetigi ile sunmak amaciyla hazirlanan Patina, bir yandan da \"The 3rd and the 7th\" isimli esere de bir saygi durusu niteligi tasiyor.",
+      "synopsisEn": "",
+      "videos": [
+        {
+          "src": "../videos/patina.webm",
+          "title": "PATINA",
+          "poster": "thumbs/vid-patina.jpg",
+          "durationSec": 297,
+          "duration": "4:57"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Yönetmen / Directed by",
+          "people": [
+            "Alican Serbest",
+            "Can Tanyeli"
+          ]
+        },
+        {
+          "role": "Müzik / Original Music by by",
+          "people": [
+            "Necati Doğa Ebrişim"
+          ]
+        },
+        {
+          "role": "Montaj / Editing",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Ekip / Crew",
+          "people": [
+            "Ömer Orhon",
+            "H. Okan Güler",
+            "Emin Oy",
+            "Ziya Zengi",
+            "Efe Erdoğan"
+          ]
+        },
+        {
+          "role": "Teşekkürler / Thanks to",
+          "people": [
+            "ISKI Terkos Waterpump Station",
+            "Misir Apartment",
+            "Istanbul Foundation for Culture and Arts (IKSV)",
+            "Bilgi University Santral Istanbul",
+            "Fener Rum High School",
+            "Halic Shipyard"
+          ]
+        },
+        {
+          "role": "Özel Teşekkür / Special Thanks to",
+          "people": [
+            "Alex Roman for inspiring us with \"The Third and the Seventh\""
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "projesayfasi-12.html"
+    },
+    {
+      "id": "wip-otomat",
+      "type": "film",
+      "title": "OTOMAT",
+      "genre": "Animasyon / Macera",
+      "director": "Alican Serbest",
+      "length": "",
+      "wip": true,
+      "icon": null,
+      "heroImg": null,
+      "poster": null,
+      "synopsisTr": "",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "kisafilmler.html"
+    },
+    {
+      "id": "9",
+      "type": "film",
+      "title": "ALARM ISTANBUL",
+      "genre": "Müzik Klibi",
+      "director": "Efe Erdoğan",
+      "length": "4' 22''",
+      "wip": false,
+      "icon": "../img/icons/alarmistanbul_indir.jpg",
+      "heroImg": "../img/icons/alarmistanbul_indir.jpg",
+      "poster": null,
+      "synopsisTr": "Efe Erdoğan'ın Prodigy'den Big Gun Down şarkısı üzerine hazırladığı klip çalışması.",
+      "synopsisEn": "Unofficial Music Video for Prodigy's Big Gun Down by Efe Erdogan.",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Efe Erdoğan"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Efe Erdoğan"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "projesayfasi-9.html"
+    },
+    {
+      "id": "8",
+      "type": "film",
+      "title": "HAKİMİYET",
+      "genre": "Bilimkurgu",
+      "director": "Alican Serbest",
+      "length": "7' 50''",
+      "wip": false,
+      "icon": "../img/icons/hakimiyet_indir.jpg",
+      "heroImg": "../img/shortsPics/hakimiyet.jpg",
+      "poster": "thumbs/vid-hakimiyet-tr.jpg",
+      "synopsisTr": "Yıl 2092. Doğal bitki örtüsü, neredeyse tamamen ortadan kalkmış durumda.\n\nBir polis ekibi, takip ettikleri şüpheliyi bir gökdelen çatısında yakalarlar.\n\nO gece, tüm insan ırkını etkileyecek acı bir gerçeği öğreneceklerdir.\n\nFilmin kendi sitesine www.hakimiyetfilm.com adresinden ulaşabilirsiniz.",
+      "synopsisEn": "It is year 2092 and vegetation is almost completely perished all over the world.\n\nA police team has just followed a suspect to a roof.\n\nThere, they will learn a bitter truth that will affect all human race.\n\nMore information can be found at dominationthemovie.com.",
+      "videos": [
+        {
+          "src": "../videos/hakimiyet-tr.webm",
+          "title": "Hakimiyet",
+          "poster": "thumbs/vid-hakimiyet-tr.jpg",
+          "durationSec": 471,
+          "duration": "7:51"
+        },
+        {
+          "src": "../videos/hakimiyet-fragman.webm",
+          "title": "Hakimiyet - Fragman",
+          "poster": "thumbs/vid-hakimiyet-fragman.jpg",
+          "durationSec": 28,
+          "duration": "0:28"
+        },
+        {
+          "src": "../videos/kameraarka.webm",
+          "title": "Hakimiyet - Kamera Arkası",
+          "poster": "thumbs/vid-kameraarka.jpg",
+          "durationSec": 373,
+          "duration": "6:13"
+        },
+        {
+          "src": "../videos/hakimiyet/cg/burcusapkaat_cg_large.webm",
+          "title": "Hakimiyet — CG Breakdown",
+          "poster": "thumbs/vid-hakimiyet-cg.jpg",
+          "durationSec": 13,
+          "duration": "0:13"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Yönetmen / Directed by",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Senaryo / Written by",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Oyuncular / Cast",
+          "people": [
+            "Özge Özberk - Yaratık / Creature",
+            "Şevket Çoruh - Lider / Leader",
+            "Nuran Eşici - Polis #1",
+            "H. Mücahit Pehlivan - Polis #2",
+            "Esra Şahin - Polis #3",
+            "Efe Erdoğan - Pilot",
+            "Meriç Marşoğlu - Reklam Mankeni / Billboard Model",
+            "Dublör / Stunt - Burcu Öz",
+            "Karakol - Turgut Han Alporal"
+          ]
+        },
+        {
+          "role": "Yapımcı / Produced by",
+          "people": [
+            "Alican Serbest",
+            "Can Tanyeli"
+          ]
+        },
+        {
+          "role": "Yönetmen Yardımcısı / Assistant Director",
+          "people": [
+            "Ayşin Özbörçek",
+            "Can Tanyeli"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni / Director of Photography",
+          "people": [
+            "Okan Güler"
+          ]
+        },
+        {
+          "role": "Işık Şefi / Gaffer",
+          "people": [
+            "Ferzan Yücel"
+          ]
+        },
+        {
+          "role": "Müzik / Music",
+          "people": [
+            "N. Doğa Ebrişim"
+          ]
+        },
+        {
+          "role": "Ses Efektleri / Sound Design",
+          "people": [
+            "Tom Evans"
+          ]
+        },
+        {
+          "role": "Dublaj Kayıt / Voice Recording",
+          "people": [
+            "Turgut Han Alporal"
+          ]
+        },
+        {
+          "role": "Mixing",
+          "people": [
+            "Tom Evans"
+          ]
+        },
+        {
+          "role": "Plastik Makyaj / Makeup Department",
+          "people": [
+            "Dükkan-ül Hayal",
+            "Emir Özer",
+            "Zeynep Nuhoğlu",
+            "Mehmet Güner",
+            "Efe Erdoğan",
+            "Ziya Zengi",
+            "Eylem Caner",
+            "Mustafa Erol"
+          ]
+        },
+        {
+          "role": "Görsel Efektler / Visual Effects",
+          "people": [
+            "Babun Postprodüksiyon"
+          ]
+        },
+        {
+          "role": "Compositing",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Models",
+          "people": [
+            "Can Tanyeli",
+            "Orçun Kayhan",
+            "Luka Stellwag",
+            "Mantas Talmantas",
+            "Giles Hudges"
+          ]
+        },
+        {
+          "role": "Kaplamalar / Textures",
+          "people": [
+            "Ziya Zengi",
+            "Pavel Cucka",
+            "Can Tanyeli",
+            "Orçun Kayhan"
+          ]
+        },
+        {
+          "role": "Particle Effects",
+          "people": [
+            "Can Tanyeli",
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Matte Painting",
+          "people": [
+            "Pavel Cucka"
+          ]
+        },
+        {
+          "role": "Karakter Animasyonu / Character Animation",
+          "people": [
+            "Dario Sanchez"
+          ]
+        },
+        {
+          "role": "Jenerik Animasyonu / Opening Animation",
+          "people": [
+            "Emir Arkman"
+          ]
+        },
+        {
+          "role": "Grafikerler / Graphic Artists",
+          "people": [
+            "Emir Arkman",
+            "Ziya Zengi",
+            "Barış Gürsel",
+            "Gökhan Demirtaş"
+          ]
+        },
+        {
+          "role": "Motion Capture Model",
+          "people": [
+            "Esra Şahin"
+          ]
+        },
+        {
+          "role": "Araç Tasarımı / Vehicle Design",
+          "people": [
+            "Can Tanyeli",
+            "Efe Erdoğan"
+          ]
+        },
+        {
+          "role": "Şehir Tasarımı",
+          "people": [
+            "Can Tanyeli"
+          ]
+        },
+        {
+          "role": "Storyboard",
+          "people": [
+            "Aydan Çınar"
+          ]
+        },
+        {
+          "role": "Konsept Çizimler / Concept Art",
+          "people": [
+            "Nephtali Andres Leal Garza",
+            "Efe Erdoğan",
+            "Ari Kambar"
+          ]
+        },
+        {
+          "role": "Kostüm Tasarımı / Costume Design",
+          "people": [
+            "Efe Erdoğan"
+          ]
+        },
+        {
+          "role": "Kostüm Sorumlusu / Costume Supervisor",
+          "people": [
+            "Ayşin Özbörçek"
+          ]
+        },
+        {
+          "role": "Kostüm Uygulama / Costume Production",
+          "people": [
+            "Seyran Tanrıtanır"
+          ]
+        },
+        {
+          "role": "Deri İşçiliği / Leather Working",
+          "people": [
+            "Ethem Turan Saraçlar"
+          ]
+        },
+        {
+          "role": "Silah Eğitmeni / Weapon Training",
+          "people": [
+            "Efe Erdoğan",
+            "Ziya Zengi"
+          ]
+        },
+        {
+          "role": "Montaj / Edited by",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Kameraman / Camera",
+          "people": [
+            "Alican Serbest",
+            "Ali Çetin"
+          ]
+        },
+        {
+          "role": "Set Amiri / Production Coordinator",
+          "people": [
+            "Yeşim Akşirin",
+            "Onur Ereren"
+          ]
+        },
+        {
+          "role": "Çekim Ekibi / Crew",
+          "people": [
+            "Kaya Paşavul",
+            "Onur Ereren",
+            "Mehmet Durgel",
+            "Ayşin Özbörçek",
+            "Orçun Kayhan",
+            "Ziya Zengi",
+            "Müge Apaydın",
+            "Okan Çam"
+          ]
+        },
+        {
+          "role": "Set Fotoğrafçısı / Photographs",
+          "people": [
+            "Ömer Orhon"
+          ]
+        },
+        {
+          "role": "Set Tasarımı / Set Design",
+          "people": [
+            "Can Tanyeli"
+          ]
+        },
+        {
+          "role": "Set İnşası / Construction",
+          "people": [
+            "Ali İhsan Yüce",
+            "Sedat Yüce"
+          ]
+        },
+        {
+          "role": "Set Kurulumu / Set Production",
+          "people": [
+            "Onur Ereren",
+            "Mehmet Durgel",
+            "Kaya Paşavul",
+            "Efe Erdoğan",
+            "Ayşin Özbörçek",
+            "Oğuz Bozkurt",
+            "Serhan Özyurt",
+            "Eylem Caner",
+            "Ziya Zengi",
+            "Esra Şahin",
+            "Kübra Özçelik",
+            "Erhun Erdoğan",
+            "Murat Aygan",
+            "Hasan Ali Ertuğrul"
+          ]
+        },
+        {
+          "role": "Kamera Arkası Kameramanı / Behind the Scenes Camera",
+          "people": [
+            "Ömer Orhon",
+            "Ziya Zengi",
+            "Onur Ereren"
+          ]
+        },
+        {
+          "role": "Halkla İlişkiler / Public Relations",
+          "people": [
+            "Güncel Özak",
+            "Erman Ünal",
+            "Ayşin Özbörçek"
+          ]
+        },
+        {
+          "role": "Hakimiyetfilm.com / Dominationthemovie.com",
+          "people": [
+            "Esra Gülkesen",
+            "Ziya Zengi"
+          ]
+        },
+        {
+          "role": "Teşekkürler / Thanks to",
+          "people": [
+            "Kadıköy Anadolu Lisesi",
+            "Kadıköy Anadolu Lisesi Mezunlar Derneği",
+            "Çilekeş",
+            "Karos Fotoğraf Stüdyosu",
+            "Ali Erol",
+            "John Hughens",
+            "Bora Denizeri",
+            "Cem Sakarkaya",
+            "Metrocity"
+          ]
+        },
+        {
+          "role": "Credits Şarkısı / Credits Song",
+          "people": [
+            "Siyah / Çilekeş"
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "full": "../img/prj/hakimiyet/behind/large/1.jpg",
+          "thumb": "../img/prj/hakimiyet/behind/tmb/1.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/hakimiyet/behind/large/2.jpg",
+          "thumb": "../img/prj/hakimiyet/behind/tmb/2.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/hakimiyet/behind/large/3.jpg",
+          "thumb": "../img/prj/hakimiyet/behind/tmb/3.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/hakimiyet/behind/large/4.jpg",
+          "thumb": "../img/prj/hakimiyet/behind/tmb/4.jpg",
+          "caption": "Set Fotoğrafı"
+        }
+      ],
+      "drawings": [
+        {
+          "full": "../img/prj/hakimiyet/cizim/large/1.jpg",
+          "thumb": "../img/prj/hakimiyet/cizim/tmb/1.jpg",
+          "caption": "Konsept Çizim"
+        },
+        {
+          "full": "../img/prj/hakimiyet/cizim/large/2.jpg",
+          "thumb": "../img/prj/hakimiyet/cizim/tmb/2.jpg",
+          "caption": "Konsept Çizim"
+        }
+      ],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": "http://www.hakimiyetfilm.com",
+      "classicPage": "projesayfasi-8.html"
+    },
+    {
+      "id": "7",
+      "type": "film",
+      "title": "MAKAS",
+      "genre": "Kara Komedi",
+      "director": "Mücahit Pehlivan",
+      "length": "21' 54''",
+      "wip": false,
+      "icon": "../img/icons/makas_indir.jpg",
+      "heroImg": "../img/icons/makas_indir.jpg",
+      "poster": null,
+      "synopsisTr": "Yürütülen bir cinayet soruşturmasında tanıkların ifadeleri alınmaktadır.\n\nSanık ve tanık hakkında bilinenler anlatılırken, bir yandan da hikayenin kimse tarafından bilinmeyen yanları açığa çıkmaktadır.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Mücahit Pehlivan"
+          ]
+        },
+        {
+          "role": "Senaryo",
+          "people": [
+            "Mücahit Pehlivan"
+          ]
+        },
+        {
+          "role": "Oyuncular",
+          "people": [
+            "Yıldırım Beyazıt - Şeref",
+            "Olgun Özdemir - Arif",
+            "Özge Kanlı - Billur",
+            "Erol Karagöz - Komşu",
+            "Esra Şahin - Sevgili",
+            "Orçun Kayhan - Barmen",
+            "Okan Güler - Sinemacı Komşu",
+            "Edip Tutal - Sivil Polis 1",
+            "Mehmet Araz - Sivil Polis 2",
+            "Hasan Ali Ertuğrul - Polis",
+            "Dolun Baştopçu - Komşu 2"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Okan Güler",
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Müzik",
+          "people": [
+            "Hayko Cepkin - Yarası Saklı",
+            "Gripin - Çok Kısa"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest",
+            "Mücahit Pehlivan"
+          ]
+        },
+        {
+          "role": "Kostüm Tasarımı",
+          "people": [
+            "Mücahit Pehlivan"
+          ]
+        },
+        {
+          "role": "Kostüm Uygulama",
+          "people": [
+            "Toygar Toran"
+          ]
+        },
+        {
+          "role": "Set Ekibi",
+          "people": [
+            "Orçun Kayhan",
+            "Efe Erdoğan",
+            "Ziya Zengi"
+          ]
+        },
+        {
+          "role": "Kamera",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Poster",
+          "people": [
+            "Kübra Özçelik"
+          ]
+        },
+        {
+          "role": "Set Fotoğrafçısı",
+          "people": [
+            "Ömer Orhon"
+          ]
+        },
+        {
+          "role": "Teşekkürler",
+          "people": [
+            "Behçet Nacar",
+            "Toygar Toran",
+            "Hayko Cepkin",
+            "Gripin",
+            "Taksim Trend",
+            "Barış Güzeloğlu",
+            "Nişantaşı Dilek Apart. Sakinleri",
+            "Dün Gece Bir Rüya Gördüm Film Ekibi",
+            "Mustafa Uzunyılmaz",
+            "Nedret Kukerik",
+            "(Erçin,Burcu,Ayşen,Peynir)",
+            "Ve emeği Geçen herkese sonsuz teşekkürler...!"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "projesayfasi-7.html"
+    },
+    {
+      "id": "6",
+      "type": "film",
+      "title": "LEKE",
+      "genre": "Korku",
+      "director": "Alican Serbest",
+      "length": "5' 39''",
+      "wip": false,
+      "icon": "../img/icons/leke_indir.jpg",
+      "heroImg": "../img/shortsPics/leke.jpg",
+      "poster": "../img/shortsPics/leke.jpg",
+      "synopsisTr": "Oğuz, kız arkadaşı Ece'nin trafik kazası geçirdiğini öğrenir.\n\nAncak o akşam öğreneceği şeyler arasında en az şok edici olanı bu olacaktır.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Senaryo",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Oyuncular",
+          "people": [
+            "Orçun Kayhan - Oğuz",
+            "Esra Şahin - Ece",
+            "Alican Serbest - Mehmet",
+            "Kübra Özçelik - Ceren"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Kaya Paşavul",
+            "Orçun Kayhan",
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Müzik",
+          "people": [
+            "Manga - Sakın Bana Söyleme"
+          ]
+        },
+        {
+          "role": "Kamera",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Ses Efektleri",
+          "people": [
+            "Onur Ereren"
+          ]
+        },
+        {
+          "role": "Set Fotoğrafçısı",
+          "people": [
+            "Ömer Orhon",
+            "Perim Doğan Askeran"
+          ]
+        },
+        {
+          "role": "Teşekkürler",
+          "people": [
+            "Manga",
+            "Hadi Elazzi"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "projesayfasi-6.html"
+    },
+    {
+      "id": "5",
+      "type": "film",
+      "title": "FİDYE",
+      "genre": "Komedi",
+      "director": "Alican Serbest",
+      "length": "14' 18''",
+      "wip": false,
+      "icon": "../img/icons/fidye_indir.jpg",
+      "heroImg": "../img/shortsPics/fidye.jpg",
+      "poster": "thumbs/vid-fidye-tr.jpg",
+      "synopsisTr": "Ayhan, içinde bulunduğu durumdan kurtulmak için mümkün olduğunca çabuk para bulmalıdır.\n\nGördüğü en kolay para kazanma yöntemi, arkadaşı Cemil'in kız arkadaşını kaçırmaktır. Ancak Cemil'in de kendi planları vardır.",
+      "synopsisEn": "",
+      "videos": [
+        {
+          "src": "../videos/fidye-tr.webm",
+          "title": "Fidye",
+          "poster": "thumbs/vid-fidye-tr.jpg",
+          "durationSec": 858,
+          "duration": "14:18"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Senaryo",
+          "people": [
+            "Alican Serbest",
+            "Caner Uğur",
+            "Alp Arslan"
+          ]
+        },
+        {
+          "role": "Oyuncular",
+          "people": [
+            "Koray Ulu - Ayhan",
+            "Aysun Kuşdoğal - Ayşe",
+            "Tardu Demirel - Cemil",
+            "Murat Yüceşan - Sinirli Garson",
+            "Gökhan Demirtaş  - Halil",
+            "Rengin Ertekin  - Gizem",
+            "Orçun Kayhan  - Garson (Hesap)",
+            "Kaya Paşavul  - Erhan",
+            "Orhan Kavrakoğlu - Selim",
+            "Can Tanyeli  - Garson #1",
+            "Güncel Özak - Garson #2"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Okan Güler",
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Müzik",
+          "people": [
+            "Strauss - Blue Danube Waltz"
+          ]
+        },
+        {
+          "role": "Yönetmen Yardımcısı",
+          "people": [
+            "Can Tanyeli"
+          ]
+        },
+        {
+          "role": "Kamera",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Figüranlar",
+          "people": [
+            "Gürgel Özver",
+            "Nihan Dalgıç",
+            "Kenan Aydın",
+            "İdil Dadan"
+          ]
+        },
+        {
+          "role": "Hikaye",
+          "people": [
+            "Caner Uğur",
+            "Alp Arslan"
+          ]
+        },
+        {
+          "role": "Set Fotoğrafçısı",
+          "people": [
+            "Ömer Orhon"
+          ]
+        },
+        {
+          "role": "Teşekkürler",
+          "people": [
+            "Açık Mutfak - Teşvikiye",
+            "Ayşe İlkorur"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "projesayfasi-5.html"
+    },
+    {
+      "id": "4",
+      "type": "film",
+      "title": "EKİP 42",
+      "genre": "Aksiyon",
+      "director": "Alican Serbest",
+      "length": "19' 45''",
+      "wip": false,
+      "icon": "../img/icons/ekip42_indir.jpg",
+      "heroImg": "../img/shortsPics/ekip42.jpg",
+      "poster": "thumbs/vid-ekip42-tr.jpg",
+      "synopsisTr": "Vampir efsanelerinin ortaya çıkmasına neden olan, insana benzeyen yırtıcı hayvanlar zamanımızda toplum içerisinde kendilerini kolaylıkla gizleyebilmekte ve avlanarak hayatlarını sürdürebilmektedir. Devletler, bu gerçeği halklarından gizlemekte, bir yandan da özel ekipler kurmaktadır.\n\nBu ekiplerin amacı, insanların arasına karışmış olan hayvanları tespit etmek ve gizlice avlamaktır.\n\nEkip 42, bu ekiplerden birisinin bir günlük hikayesidir.",
+      "synopsisEn": "",
+      "videos": [
+        {
+          "src": "../videos/ekip42-tr.webm",
+          "title": "Ekip 42",
+          "poster": "thumbs/vid-ekip42-tr.jpg",
+          "durationSec": 1183,
+          "duration": "19:43"
+        },
+        {
+          "src": "../videos/ekip42ka-tr.webm",
+          "title": "Ekip 42 - Kamera Arkası",
+          "poster": "thumbs/vid-ekip42ka-tr.jpg",
+          "durationSec": 1908,
+          "duration": "31:48"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Senaryo",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Oyuncular",
+          "people": [
+            "Murat Yüceşan - İlker",
+            "Hayrettin Baran - Vampir",
+            "Gökhan Demirtaş - Lider   42",
+            "Ziya Zengi - Cem",
+            "Berran Sözer - Hande",
+            "Onur   Ereren - Cenkay",
+            "Erencan Ereren - Serkan",
+            "Efe Erdoğan - Uğur",
+            "Okan Güler - Ercan",
+            "Orçun Kayhan - Vampir   (Flashback)",
+            "Türcan Serbest - Patron Meriç Marşoğlu -   Av",
+            "Can Tanyeli - Av (Flashback)",
+            "Burcu Öz - Dişi   Vampir",
+            "Hakan Sim - Erkek Vampir"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Okan Güler",
+            "Tardu Demirel"
+          ]
+        },
+        {
+          "role": "Müzik",
+          "people": [
+            "Dünya Kızılçay",
+            "Erencan Ereren",
+            "Onur Ereren"
+          ]
+        },
+        {
+          "role": "Credits Şarkısı",
+          "people": [
+            "Bilirdik Bilmezdik",
+            "Golatkin",
+            "Söz/Müzik: Burak   Mağralı"
+          ]
+        },
+        {
+          "role": "Yönetmen Yardımcısı",
+          "people": [
+            "Onur Ereren",
+            "Tardu Demirel"
+          ]
+        },
+        {
+          "role": "Kamera",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Figüranlar",
+          "people": [
+            "Tardu Demirel",
+            "Mehmet Durgel",
+            "Nazlı Tuğrul",
+            "Deniz   Kızılcabölük",
+            "Asude Velioğlu"
+          ]
+        },
+        {
+          "role": "Berran Sözer'in Dublörleri",
+          "people": [
+            "Burcu Öz",
+            "Duygun Göktürk"
+          ]
+        },
+        {
+          "role": "Set Tasarımı",
+          "people": [
+            "Can Tanyeli"
+          ]
+        },
+        {
+          "role": "Yara Makyajları",
+          "people": [
+            "Gürgel Özver"
+          ]
+        },
+        {
+          "role": "Makyöz",
+          "people": [
+            "Burcu Öz"
+          ]
+        },
+        {
+          "role": "3D Animasyon",
+          "people": [
+            "Mehmet Durgel"
+          ]
+        },
+        {
+          "role": "2D Çizimler",
+          "people": [
+            "Efe Erdoğan"
+          ]
+        },
+        {
+          "role": "Kostüm Tasarımı",
+          "people": [
+            "Onur Ereren",
+            "Rengin Ertekin"
+          ]
+        },
+        {
+          "role": "Set Ekibi",
+          "people": [
+            "Can Tanyeli",
+            "Mehmet Durgel",
+            "Caner Serbest",
+            "Kaya   Paşavul",
+            "Güncel Özak",
+            "Cüneyt Ercan Baran"
+          ]
+        },
+        {
+          "role": "Set Fotoğrafçısı",
+          "people": [
+            "Ömer Orhon"
+          ]
+        },
+        {
+          "role": "Kamera Arkası",
+          "people": [
+            "Onur Ereren"
+          ]
+        },
+        {
+          "role": "Teşekkürler",
+          "people": [
+            "Demir İthalat",
+            "Minton",
+            "Sinbo",
+            "Türkiye Jokey   Kulübü",
+            "Leman Dergi Grubu",
+            "Şişli Merkez Nalburiye",
+            "Hasan Orhon",
+            "Sadi   Çilingir",
+            "Orhan Kavrakoğlu",
+            "Bleda Hacıalihafız"
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "full": "../img/prj/ekip42/behind/large/17.jpg",
+          "thumb": "../img/transparent.gif",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/1.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/1.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/2.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/2.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/3.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/3.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/4.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/4.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/5.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/5.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/6.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/6.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/7.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/7.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/8.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/8.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/9.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/9.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/10.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/10.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/11.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/11.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/12.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/12.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/13.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/13.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/14.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/14.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/15.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/15.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ekip42/behind/large/16.jpg",
+          "thumb": "../img/prj/ekip42/behind/tmb/16.jpg",
+          "caption": "Set Fotoğrafı"
+        }
+      ],
+      "drawings": [],
+      "musicNote": "Ekip 42'nin kapanış parçası, Söz ve Müzikleri Burak Mağralı'ya ait olan \"Bilirdik Bilmezdik\", Golatkin tarafından hazırlandı.\n\nFilmin sonunda yalnızca ilk 1.5 dakikası bulunan şarkının tamamını buradan indirebilirsiniz:\n\nGolatkin - Bilirdik Bilmezdik (arşivde yok)",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "projesayfasi-4.html"
+    },
+    {
+      "id": "3",
+      "type": "film",
+      "title": "EJECT",
+      "genre": "Komedi - Deneysel",
+      "director": "Efe Erdoğan",
+      "length": "3' 11''",
+      "wip": false,
+      "icon": "../img/icons/eject_indir.jpg",
+      "heroImg": "../img/shortsPics/eject.jpg",
+      "poster": "../img/shortsPics/eject.jpg",
+      "synopsisTr": "Basit bir istek, açılmayan bir sürücü, sonsuz bir inat!\n\nEfe Erdoğan'ın ilk kısa filmi.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Efe Erdoğan"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "projesayfasi-3.html"
+    },
+    {
+      "id": "2",
+      "type": "film",
+      "title": "LADY X - BÖLÜM 12",
+      "genre": "Aksiyon",
+      "director": "Alican Serbest",
+      "length": "7'",
+      "wip": false,
+      "icon": "../img/icons/ladyx_indir.jpg",
+      "heroImg": "../img/shortsPics/ladyx.jpg",
+      "poster": "../img/shortsPics/ladyx.jpg",
+      "synopsisTr": "Lady X, uluslararası bir web dizisi. Konu Lady X kod adlı ajanın dünyayı dolaşarak, farklı ülkelerden çeşitli eşyaları toplaması üzerine kurulu. Her bölüm dünyanın dört bir yanından projeye dahil olan farklı yönetmenler tarafından çekilmekte.\n\nBabun Film, Bölüm 12'yi çekme görevini almış olan ekipti.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Yapımcı",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Yardımcı Yapımcılar",
+          "people": [
+            "Paul Sedillo",
+            "Ken Tanaka",
+            "Rob Lohman",
+            "John Locke"
+          ]
+        },
+        {
+          "role": "Senaryo",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Kamera",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Oyuncular",
+          "people": [
+            "Asu Aksu  - Lady X",
+            "Gökhan Demirtaş - Kurye",
+            "Murat Yüceşan - Mavili Hırsız",
+            "Kaya Paşavul - Siyahlı Hırsız",
+            "Orçun Kayhan  - Patron",
+            "Ziya Zengi - Çantayı Getiren Adam",
+            "Onur Ereren  - Takım Elbiseli Adam 1",
+            "Can Burak Çilingir - Takım Elbiseli Adam 2"
+          ]
+        },
+        {
+          "role": "Patlayıcılar",
+          "people": [
+            "Alican Serbest",
+            "Orhan Kavrakoğlu",
+            "Bora Öztaş"
+          ]
+        },
+        {
+          "role": "Görsel Efektler",
+          "people": [
+            "Orçun Kayhan",
+            "Erkut Çakal"
+          ]
+        },
+        {
+          "role": "Fotoğraf",
+          "people": [
+            "Hasan Ali Ertuğrul"
+          ]
+        },
+        {
+          "role": "Müzik",
+          "people": [
+            "Beste: Erencan Ereren",
+            "Enstrüman: Erencan Ereren",
+            "Kayıt: Onur Ereren"
+          ]
+        },
+        {
+          "role": "Jenerik Tasarımı",
+          "people": [
+            "Roger Yamauchi ( http://roger3d.tripod.com",
+            ", roger3d@hotmail.com"
+          ]
+        },
+        {
+          "role": "Açılış Müziği",
+          "people": [
+            "\"Mind Star Seven\"",
+            "Courtesy of Freeplay Music",
+            "http://www.freeplaymusic.com"
+          ]
+        },
+        {
+          "role": "Teşekkürler",
+          "people": [
+            "Ömer Orhon ve Cihan Altınyayla",
+            "Can Tanyeli",
+            "\"Gülbeyaz\" Ekibi",
+            "Kağan Aybudak"
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "full": "../img/prj/ladyx/behind/large/1.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/1.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/2.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/2.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/3.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/3.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/4.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/4.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/5.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/5.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/6.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/6.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/7.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/7.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/8.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/8.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/9.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/9.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/10.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/10.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/11.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/11.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/12.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/12.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/13.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/13.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/14.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/14.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/15.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/15.jpg",
+          "caption": "Set Fotoğrafı"
+        },
+        {
+          "full": "../img/prj/ladyx/behind/large/16.jpg",
+          "thumb": "../img/prj/ladyx/behind/tmb/16.jpg",
+          "caption": "Set Fotoğrafı"
+        }
+      ],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": "http://roger3d.tripod.com",
+      "classicPage": "projesayfasi-2.html"
+    },
+    {
+      "id": "1",
+      "type": "film",
+      "title": "SONSUZ",
+      "genre": "Psikolojik Gerilim",
+      "director": "Ömer Orhon",
+      "length": "3' 37''",
+      "wip": false,
+      "icon": "../img/icons/sonsuz_indir.jpg",
+      "heroImg": "../img/shortsPics/sonsuz.jpg",
+      "poster": "../img/shortsPics/sonsuz.jpg",
+      "synopsisTr": "\"Sonsuz\" bir adamın tam anlamıyla \"kendi içindeki şeytan\"la yüzleşmesi üzerine bir kısa film.\n\nAynı zamanda Ömer Orhon'un ilk yönetmenlik denemesi.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Ömer Orhon"
+          ]
+        },
+        {
+          "role": "Senaryo",
+          "people": [
+            "Ömer Orhon",
+            "Onur Ereren"
+          ]
+        },
+        {
+          "role": "Oyuncular",
+          "people": [
+            "Onur Ereren - Ego / Alterego"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Yönetmen Yardımcısı",
+          "people": [
+            "Asu Aksu"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "projesayfasi-1.html"
+    }
+  ],
+  "works": [
+    {
+      "id": "9",
+      "type": "work",
+      "title": "2009 COMPOSITING SHOWREEL - Alican Serbest",
+      "genre": "Showreel",
+      "director": "",
+      "length": "2' 17''",
+      "wip": false,
+      "icon": "../img/icons/alicancompreel_indir.jpg",
+      "heroImg": "../img/icons/alicancompreel_indir.jpg",
+      "poster": "../img/icons/alicancompreel_indir.jpg",
+      "synopsisTr": "Alican Serbest'e ait Compositing işlerinin sunulduğu showreel. Sahne ayrıntılarını http://www.babun.org/alicanserbest_compreel_breakdown.pdf adresinden görebilirsiniz.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": "../alicanserbest_compreel_breakdown.pdf",
+      "externalUrl": null,
+      "classicPage": "issayfasi-9.html"
+    },
+    {
+      "id": "8",
+      "type": "work",
+      "title": "KURNAZ - Çiçek",
+      "genre": "Klip",
+      "director": "Özgür Özkaplan",
+      "length": "4' 12''",
+      "wip": false,
+      "icon": "../img/icons/cicek_indir.jpg",
+      "heroImg": "../img/shortsPics/cicek.jpg",
+      "poster": "thumbs/vid-cicek-tr.jpg",
+      "synopsisTr": "Kurnaz grubunun çıkış şarkısı olarak seçilen Çiçek isimli şarkıya Özgür Özkaplan tarafından çekilen klipte Post Prodüksiyon, Babun Film tarafından gerçekleştirildi.",
+      "synopsisEn": "This first music video of Kurnaz is directed by Ozgur Ozkaplan while Babun Film shouldered post production work in the project.",
+      "videos": [
+        {
+          "src": "../videos/cicek-tr.webm",
+          "title": "Kurnaz - Çiçek",
+          "poster": "thumbs/vid-cicek-tr.jpg",
+          "durationSec": 262,
+          "duration": "4:22"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Özgür Özkaplan"
+          ]
+        },
+        {
+          "role": "Prodüktör",
+          "people": [
+            "Ozan Altun"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Tuncay Gülcü"
+          ]
+        },
+        {
+          "role": "Post Prodüksiyon",
+          "people": [
+            "Alican Serbest"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "issayfasi-8.html"
+    },
+    {
+      "id": "6",
+      "type": "work",
+      "title": "NIKKEN",
+      "genre": "Tanıtım Filmi",
+      "director": "Alican Serbest",
+      "length": "16'",
+      "wip": false,
+      "icon": "../img/icons/nikken_indir.jpg",
+      "heroImg": "../img/icons/nikken_indir.jpg",
+      "poster": null,
+      "synopsisTr": "Nikken Türkiye'nin danışman sunum videosu ve Flash animasyon sunumu Babun Film tarafından hazırlandı.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "İkinci Yönetmen",
+          "people": [
+            "Ziya Zengi"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Okan Güler"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Flash Animasyon",
+          "people": [
+            "Ziya Zengi"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "issayfasi-6.html"
+    },
+    {
+      "id": "5",
+      "type": "work",
+      "title": "ÇİLEKEŞ - Siyah",
+      "genre": "Klip",
+      "director": "Ziya Zengi",
+      "length": "5'00''",
+      "wip": false,
+      "icon": "../img/icons/siyah_indir.jpg",
+      "heroImg": "../img/icons/siyah_indir.jpg",
+      "poster": null,
+      "synopsisTr": "Çilekeş'in Siyah isimli şarkısına klip, ilk yönetmenliğini yapan Ziya Zengi tarafından çekildi. Şarkı aynı zamanda Hakimiyet'in sonunda çalmakta olduğundan ötürü klip içeriği, film ile alakalı kuruldu.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Ziya Zengi"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Okan Güler",
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Kameraman",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Oyuncular",
+          "people": [
+            "Efe Erdoğan",
+            "Kaya Paşavul",
+            "Orçun Kayhan",
+            "Güncel Özak",
+            "Rengin Ertekin",
+            "Emir Arkman",
+            "Esra Şahin",
+            "Erman Ünal",
+            "Okan Güler",
+            "Esra Gülkesen",
+            "Serkan Ayan",
+            "Ziya Zengi",
+            "Alican Serbest",
+            "Ömer Orhon",
+            "ve Çilekeş Hayranları"
+          ]
+        },
+        {
+          "role": "Teşekkürler",
+          "people": [
+            "Bronx"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "issayfasi-5.html"
+    },
+    {
+      "id": "4",
+      "type": "work",
+      "title": "MESUT UĞUREL - The Bellydance Of The Bumblebee",
+      "genre": "Klip",
+      "director": "Emir Arkman - Doruk Ak",
+      "length": "3' 23''",
+      "wip": false,
+      "icon": "../img/icons/bumblebee_indir.jpg",
+      "heroImg": "../img/icons/bumblebee_indir.jpg",
+      "poster": "../img/icons/bumblebee_indir.jpg",
+      "synopsisTr": "Gitarist Mesut Uğurel'in en son üzerinde çalıştığı proje, Flight of the Bumblebee * adlı eserin uyarlaması olan \"Bellydance of the Bumblebee\" parcasina, Mesut Uğurel'in tanitimi amacıyla klip çekildi.\n\n*\"The Flight of the Bumblebee\" 1899-1900 yıllarında Nikolai Rimsky-Korsakov tarafından The Tale of Tsar Saltan adlı operası için düzenlenmiş bir eserdir.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Emir Arkman",
+            "Doruk Ak"
+          ]
+        },
+        {
+          "role": "Post Prodüksiyon",
+          "people": [
+            "Emir Arkman"
+          ]
+        },
+        {
+          "role": "Asistan",
+          "people": [
+            "Nil Mandağ"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "issayfasi-4.html"
+    },
+    {
+      "id": "3",
+      "type": "work",
+      "title": "ALCATEL-LUCENT KARİYER GÜNLERİ",
+      "genre": "Tanıtım Filmi",
+      "director": "Alican Serbest",
+      "length": "8' 30''",
+      "wip": false,
+      "icon": "../img/icons/alcatel_indir.jpg",
+      "heroImg": "../img/icons/alcatel_indir.jpg",
+      "poster": null,
+      "synopsisTr": "Alcatel-Lucent'in üniversitelerdeki kariyer günlerinde gösterilecek olan tanıtım filminin çekimi ve montajlanması Babun Film tarafından yapıldı.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Yönetmen",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Okan Güler"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Yönetmen Yardımcısı",
+          "people": [
+            "Ziya Zengi"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "issayfasi-3.html"
+    },
+    {
+      "id": "1",
+      "type": "work",
+      "title": "ANİMA - El Kadar Bir Kız",
+      "genre": "Klip",
+      "director": "",
+      "length": "4' 21''",
+      "wip": false,
+      "icon": "../img/icons/elkadar_indir.jpg",
+      "heroImg": "../img/shortsPics/elkadar.jpg",
+      "poster": "../img/shortsPics/elkadar.jpg",
+      "synopsisTr": "Anima'nın \"El Kadar Bir Kız\" isimli şarkılarına çekilen klibin produksiyonu Babun Film tarafindan gerceklestirildi.",
+      "synopsisEn": "",
+      "videos": [],
+      "credits": [
+        {
+          "role": "Görüntü Yönetmeni",
+          "people": [
+            "Okan Güler"
+          ]
+        },
+        {
+          "role": "Montaj",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Kameraman",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Set Ekibi",
+          "people": [
+            "Efe Erdoğan",
+            "Kaya Paşavul",
+            "Mücahit Pehlivan"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "issayfasi-1.html"
+    },
+    {
+      "id": "2",
+      "type": "work",
+      "title": "GİRESUN G-CITY AÇILIŞI",
+      "genre": "Tanıtım",
+      "director": "",
+      "length": "1:21",
+      "wip": false,
+      "icon": "../img/icons/giresun_indir.jpg",
+      "heroImg": "../img/icons/giresun_indir.jpg",
+      "poster": "thumbs/vid-giresun-tr.jpg",
+      "synopsisTr": "Giresun G-City Alışveriş Merkezi'nin açılışını görüntüledik.",
+      "synopsisEn": "",
+      "videos": [
+        {
+          "src": "../videos/giresun-tr.webm",
+          "title": "Giresun G-City Açılışı",
+          "poster": "thumbs/vid-giresun-tr.jpg",
+          "durationSec": 81,
+          "duration": "1:21"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Kamera",
+          "people": [
+            "Alican Serbest"
+          ]
+        },
+        {
+          "role": "Fotoğraflar",
+          "people": [
+            "Güncel Özak"
+          ]
+        }
+      ],
+      "photos": [],
+      "drawings": [],
+      "musicNote": "",
+      "pdfBreakdown": null,
+      "externalUrl": null,
+      "classicPage": "issayfasi-2.html"
+    }
+  ],
+  "dubs": [
+    {
+      "id": "film",
+      "title": "FILM",
+      "video": "../videos/film.webm",
+      "icon": "../img/icons/film_indir.jpg",
+      "poster": "thumbs/dub-film.jpg",
+      "durationSec": 92,
+      "duration": "1:32",
+      "cast": "Ziya Zengi(Edward Cullen), Zeynep Karagozoglu(Bella Swan), Can Tanyeli(Jacob Black)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Twilight: New Moon",
+      "remasterTitle": "Twilight - New Moon (2009)",
+      "remasterNotes": "Native 23.976 fps; custom Turkish pop song in car; preserve Babun music during car segment.",
+      "youtube": "http://www.youtube.com/watch?v=HkM2eqELrRU",
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/film.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/film.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/film.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "ciftlik",
+      "title": "ÇİFTLİK",
+      "video": "../videos/ciftlik.webm",
+      "icon": "../img/icons/ciftlik_indir.jpg",
+      "poster": "thumbs/dub-ciftlik.jpg",
+      "durationSec": 164,
+      "duration": "2:44",
+      "cast": "Ziya Zengi (Jack Twist), Efe Erdoğan (Ennis Del Mar)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Brokeback Mountain",
+      "remasterTitle": "Brokeback Mountain (2005)",
+      "remasterNotes": "Lakeside final argument by pickup trucks.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/ciftlik.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/ciftlik.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/ciftlik.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "gokdelen",
+      "title": "GÖKDELEN",
+      "video": "../videos/gokdelen.webm",
+      "icon": "../img/icons/gokdelen_indir.jpg",
+      "poster": "thumbs/dub-gokdelen.jpg",
+      "durationSec": 69,
+      "duration": "1:09",
+      "cast": "Ziya Zengi (Harvey Dent), Efe Erdoğan (James Gordon)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "The Dark Knight",
+      "remasterTitle": "The Dark Knight (2008)",
+      "remasterNotes": "Gordon enters Harvey Dent's skyscraper office.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/gokdelen.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/gokdelen.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/gokdelen.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "korku",
+      "title": "KORKU",
+      "video": "../videos/korku.webm",
+      "icon": "../img/icons/korku_indir.jpg",
+      "poster": "thumbs/dub-korku.jpg",
+      "durationSec": 85,
+      "duration": "1:25",
+      "cast": "Efe Erdoğan (Sayid), Ziya Zengi (Sawyer), Müge Apaydın (Shannon), Alican Serbest (Charlie), Dolun Baştopçu (Kate), Kaya Paşavul (Boone)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "\"Lost\" - 1. Sezon 3. Bölüm",
+      "remasterTitle": "Lost S01E03",
+      "remasterNotes": "Nighttime beach campfire; full episode ~43 min.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/korku.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/korku.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/korku.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "basvuru",
+      "title": "BAŞVURU",
+      "video": "../videos/basvuru.webm",
+      "icon": "../img/icons/basvuru_indir.jpg",
+      "poster": "thumbs/dub-basvuru.jpg",
+      "durationSec": 71,
+      "duration": "1:11",
+      "cast": "Ziya Zengi (Harry S. Stamper / A.J. Frost) , Can Tanyeli (Charles 'Chick' Chapple / Oscar Choi), Alican Serbest (Rockhound), Efe Erdoğan (Jayotis 'Bear' Kurleenbear / Max Lennert / Gruber)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Armageddon",
+      "remasterTitle": "Armageddon (1998)",
+      "remasterNotes": "NASA conference room; 9.8% quiet/silence gaps.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/basvuru.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/basvuru.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/basvuru.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "dost",
+      "title": "DOST",
+      "video": "../videos/dost.webm",
+      "icon": "../img/icons/dost_indir.jpg",
+      "poster": "thumbs/dub-dost.jpg",
+      "durationSec": 82,
+      "duration": "1:22",
+      "cast": "Ziya Zengi (Agent Smith), Efe Erdoğan (Morpheus)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "The Matrix",
+      "remasterTitle": "The Matrix (1999)",
+      "remasterNotes": "Agent Smith interrogating Morpheus.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/dost.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/dost.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/dost.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "yazlik",
+      "title": "YAZLIK",
+      "video": "../videos/yazlik.webm",
+      "icon": "../img/icons/yazlik_indir.jpg",
+      "poster": "thumbs/dub-yazlik.jpg",
+      "durationSec": 77,
+      "duration": "1:17",
+      "cast": "Efe Erdoğan (Leonidas), Ziya Zengi (Xerxes)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "300",
+      "remasterTitle": "300 (2006)",
+      "remasterNotes": "Xerxes golden throne stairs confrontation with Leonidas.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/yazlik.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/yazlik.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/yazlik.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "babam",
+      "title": "BABAM",
+      "video": "../videos/babam.webm",
+      "icon": "../img/icons/babam_indir.jpg",
+      "poster": "thumbs/dub-babam.jpg",
+      "durationSec": 124,
+      "duration": "2:04",
+      "cast": "Ziya Zengi (Jack Bauer), Müge Apaydın (Audrey Heller Reines), Nevin Gündüz (Sarah Gavin), Efe Erdoğan (Edgar Stiles)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "\"24\" - 4. Sezon/10. Bölüm",
+      "remasterTitle": "24 S04E10",
+      "remasterNotes": "Native 24 split-screen phone call; full episode is ~43 min.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/babam.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/babam.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/babam.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "durak",
+      "title": "DURAK",
+      "video": "../videos/durak.webm",
+      "icon": "../img/icons/durak_indir.jpg",
+      "poster": "thumbs/dub-durak.jpg",
+      "durationSec": 42,
+      "duration": "0:42",
+      "cast": "Efe Erdoğan (Obi Wan Kenobi), Ziya Zengi (Anakin Skywalker)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Star Wars Episode III - Revenge of the Sith",
+      "remasterTitle": "Star Wars Episode III - Revenge of the Sith (2005)",
+      "remasterNotes": "Coruscant shuttle goodbye; 42s.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/durak.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/durak.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/durak.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "tayin",
+      "title": "TAYİN",
+      "video": "../videos/tayin.webm",
+      "icon": "../img/icons/tayin_indir.jpg",
+      "poster": "thumbs/dub-tayin.jpg",
+      "durationSec": 155,
+      "duration": "2:35",
+      "cast": "Efe Erdoğan (Dutch), Ziya Zengi (Dillon), Can Tanyeli (General Phillips)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Predator",
+      "remasterTitle": "Predator (1987)",
+      "remasterNotes": "Camp briefing + Dutch/Dillon handshake; archived dub has hardcoded letterbox bars.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/tayin.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/tayin.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/tayin.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "ayi",
+      "title": "AYI",
+      "video": "../videos/ayi.webm",
+      "icon": "../img/icons/ayi_indir.jpg",
+      "poster": "thumbs/dub-ayi.jpg",
+      "durationSec": 122,
+      "duration": "2:02",
+      "cast": "Ziya Zengi (Nathan Algren), Efe Erdoğan (Katsumoto)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "The Last Samurai",
+      "remasterTitle": "The Last Samurai (2003)",
+      "remasterNotes": "Wooden temple corridor; bird ambience present.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/ayi.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/ayi.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/ayi.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "dede",
+      "title": "DEDE",
+      "video": "../videos/dede.webm",
+      "icon": "../img/icons/dede_indir.jpg",
+      "poster": "thumbs/dub-dede.jpg",
+      "durationSec": 77,
+      "duration": "1:17",
+      "cast": "Efe Erdoğan (Raiden), Ziya Zengi (Liu Kang), Can Tanyeli (Keşiş)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Mortal Kombat",
+      "remasterTitle": "Mortal Kombat (1995)",
+      "remasterNotes": "Shaolin courtyard Raiden/Liu Kang; 22 kHz ADPCM; 29% silence gaps.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/dede.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/dede.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/dede.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "istek",
+      "title": "İSTEK",
+      "video": "../videos/istek.webm",
+      "icon": "../img/icons/istek_indir.jpg",
+      "poster": "thumbs/dub-istek.jpg",
+      "durationSec": 75,
+      "duration": "1:15",
+      "cast": "Ziya Zengi (Gabriel Shear), Efe Erdoğan (Agent J.T. Roberts), Alican Serbest ( Assistant Director Bill Joy)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Swordfish",
+      "remasterTitle": "Swordfish (2001)",
+      "remasterNotes": "Bank hostage standoff; appears both in opening flash-forward and climax — scan whole movie.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/istek.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/istek.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/istek.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "kurbaga",
+      "title": "KURBAĞA",
+      "video": "../videos/kurbaga.webm",
+      "icon": "../img/icons/kurbaga_indir.jpg",
+      "poster": "thumbs/dub-kurbaga.jpg",
+      "durationSec": 69,
+      "duration": "1:09",
+      "cast": "Ziya Zengi (Dr. William Weir), Ziya Zengi (Cooper), Efe Erdogan (Kaptan Miller), Efe Erdogan (Dj), Alican Serbest (Justin)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Event Horizon",
+      "remasterTitle": "Event Horizon (1997)",
+      "remasterNotes": "Dr. Weir folding poster wormhole scene; 22 kHz ADPCM.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/kurbaga.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/kurbaga.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/kurbaga.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "bakkal",
+      "title": "BAKKAL",
+      "video": "../videos/bakkal.webm",
+      "icon": "../img/icons/bakkal_indir.jpg",
+      "poster": "thumbs/dub-bakkal.jpg",
+      "durationSec": 88,
+      "duration": "1:28",
+      "cast": "Ziya Zengi (Neo/Morpheus), Efe Erdoğan (Captain Rolland), Seda Kuşçuoğlu (Niobe), Alican Serbest (Trinity)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "The Matrix Revolutions",
+      "remasterTitle": "The Matrix Revolutions (2003)",
+      "remasterNotes": "Native 23.976 fps; Hammer ship briefing.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/bakkal.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/bakkal.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/bakkal.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "cuzdan",
+      "title": "CÜZDAN",
+      "video": "../videos/cuzdan.webm",
+      "icon": "../img/icons/cuzdan_indir.jpg",
+      "poster": "thumbs/dub-cuzdan.jpg",
+      "durationSec": 127,
+      "duration": "2:07",
+      "cast": "Ziya Zengi (Morpheus), Kalabalık: Efe Erdoğan, Onur Ereren, Kaya Paşavul, Alican Serbest",
+      "editor": "Alican Serbest",
+      "sourceFilm": "The Matrix Reloaded",
+      "remasterTitle": "The Matrix Reloaded (2003)",
+      "remasterNotes": "Zion cave speech; 22 kHz ADPCM; hard silence drops; keep cavern echo on voice.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/cuzdan.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/cuzdan.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/cuzdan.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    }
+  ],
+  "crew": [
+    {
+      "id": "1",
+      "name": "Alican Serbest",
+      "role": "Kurucu / Ekip Yöneticisi",
+      "email": "aserbest (@) babun.org",
+      "photo": "../img/ekipBios/1.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "1",
+          "title": "SONSUZ",
+          "roles": [
+            "Görüntü Yönetmeni",
+            "Montaj"
+          ]
+        },
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Yönetmen",
+            "Yapımcı",
+            "Senaryo",
+            "Kamera",
+            "Montaj",
+            "Patlayıcılar"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Yönetmen",
+            "Senaryo",
+            "Kamera",
+            "Montaj"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Yönetmen",
+            "Senaryo",
+            "Görüntü Yönetmeni",
+            "Kamera",
+            "Montaj"
+          ]
+        },
+        {
+          "projectId": "6",
+          "title": "LEKE",
+          "roles": [
+            "Yönetmen",
+            "Senaryo",
+            "Oyuncu",
+            "Görüntü Yönetmeni",
+            "Kamera",
+            "Montaj"
+          ]
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": [
+            "Görüntü Yönetmeni",
+            "Montaj",
+            "Kamera"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Yönetmen",
+            "Senaryo",
+            "Yapımcı",
+            "Compositing",
+            "Particle Effects",
+            "Montaj",
+            "Kamera"
+          ]
+        },
+        {
+          "projectId": "12",
+          "title": "PATINA",
+          "roles": [
+            "Yönetmen / Directed by",
+            "Montaj / Editing"
+          ]
+        },
+        {
+          "projectId": "wip-otomat",
+          "title": "OTOMAT",
+          "roles": [
+            "Yönetmen"
+          ]
+        }
+      ],
+      "dubCredits": [
+        "CÜZDAN",
+        "KURBAĞA",
+        "DEDE",
+        "TAYİN",
+        "BAKKAL",
+        "İSTEK",
+        "AYI",
+        "DURAK",
+        "BABAM",
+        "DOST",
+        "KORKU",
+        "ÇİFTLİK",
+        "YAZLIK",
+        "BAŞVURU",
+        "FILM",
+        "GÖKDELEN"
+      ],
+      "workCredits": [
+        {
+          "workId": "8",
+          "title": "KURNAZ - Çiçek",
+          "roles": [
+            "Post Prodüksiyon"
+          ]
+        },
+        {
+          "workId": "6",
+          "title": "NIKKEN",
+          "roles": [
+            "Yönetmen",
+            "Montaj"
+          ]
+        },
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Görüntü Yönetmeni",
+            "Montaj",
+            "Kameraman",
+            "Oyuncular"
+          ]
+        },
+        {
+          "workId": "3",
+          "title": "ALCATEL-LUCENT KARİYER GÜNLERİ",
+          "roles": [
+            "Yönetmen",
+            "Montaj"
+          ]
+        },
+        {
+          "workId": "1",
+          "title": "ANİMA - El Kadar Bir Kız",
+          "roles": [
+            "Montaj",
+            "Kameraman"
+          ]
+        },
+        {
+          "workId": "2",
+          "title": "GİRESUN G-CITY AÇILIŞI",
+          "roles": [
+            "Kamera"
+          ]
+        }
+      ],
+      "classicPage": "ekip-1.html"
+    },
+    {
+      "id": "17",
+      "name": "Berran Sözer",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/17.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-17.html"
+    },
+    {
+      "id": "22",
+      "name": "Burcu Öz",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/22.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu",
+            "Dublör",
+            "Makyöz"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Oyuncu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-22.html"
+    },
+    {
+      "id": "16",
+      "name": "Efe Erdoğan",
+      "role": "Çizer",
+      "email": "",
+      "photo": "../img/ekipBios/16.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "3",
+          "title": "EJECT",
+          "roles": [
+            "Yönetmen"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu",
+            "2D Çizimler"
+          ]
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": [
+            "Set Ekibi"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Oyuncu",
+            "Plastik Makyaj",
+            "Araç Tasarımı",
+            "Konsept Çizimler",
+            "Kostüm Tasarımı",
+            "Silah Eğitmeni",
+            "Set Kurulumu"
+          ]
+        },
+        {
+          "projectId": "12",
+          "title": "PATINA",
+          "roles": [
+            "Ekip / Crew"
+          ]
+        },
+        {
+          "projectId": "9",
+          "title": "ALARM ISTANBUL",
+          "roles": [
+            "Yönetmen",
+            "Montaj"
+          ]
+        }
+      ],
+      "dubCredits": [
+        "CÜZDAN",
+        "KURBAĞA",
+        "DEDE",
+        "TAYİN",
+        "BAKKAL",
+        "İSTEK",
+        "AYI",
+        "DURAK",
+        "BABAM",
+        "DOST",
+        "KORKU",
+        "ÇİFTLİK",
+        "YAZLIK",
+        "BAŞVURU",
+        "GÖKDELEN"
+      ],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        },
+        {
+          "workId": "1",
+          "title": "ANİMA - El Kadar Bir Kız",
+          "roles": [
+            "Set Ekibi"
+          ]
+        }
+      ],
+      "classicPage": "ekip-16.html"
+    },
+    {
+      "id": "35",
+      "name": "Emir Arkman",
+      "role": "Animatör",
+      "email": "",
+      "photo": null,
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Jenerik Animasyonu",
+            "Grafikerler"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        },
+        {
+          "workId": "4",
+          "title": "MESUT UĞUREL - The Bellydance Of The Bumblebee",
+          "roles": [
+            "Yönetmen",
+            "Post Prodüksiyon"
+          ]
+        }
+      ],
+      "classicPage": "ekip-35.html"
+    },
+    {
+      "id": "37",
+      "name": "Erman Ünal",
+      "role": "Reklam ve Halkla İlişkiler",
+      "email": "eunal (@) babun.org",
+      "photo": null,
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Halkla İlişkiler / Public Relations"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        }
+      ],
+      "classicPage": "ekip-37.html"
+    },
+    {
+      "id": "33",
+      "name": "Esra Şahin",
+      "role": "",
+      "email": "esrasahin (@) babun.org",
+      "photo": "../img/ekipBios/33.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "6",
+          "title": "LEKE",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Oyuncular / Cast",
+            "Motion Capture Model",
+            "Set Kurulumu / Set Production"
+          ]
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": [
+            "Oyuncular"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        }
+      ],
+      "classicPage": "ekip-33.html"
+    },
+    {
+      "id": "36",
+      "name": "Eylem Caner",
+      "role": "",
+      "email": "",
+      "photo": null,
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Plastik Makyaj",
+            "Set Kurulumu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-36.html"
+    },
+    {
+      "id": "3",
+      "name": "Gökhan Demirtaş",
+      "role": "Webmaster",
+      "email": "",
+      "photo": "../img/ekipBios/3.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Grafikerler"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-3.html"
+    },
+    {
+      "id": "23",
+      "name": "Güncel Özak",
+      "role": "Reklam ve Halkla İlişkiler",
+      "email": "guncelozak (@) babun.org",
+      "photo": "../img/ekipBios/23.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Set Ekibi"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Halkla İlişkiler / Public Relations"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        },
+        {
+          "workId": "2",
+          "title": "GİRESUN G-CITY AÇILIŞI",
+          "roles": [
+            "Fotoğraflar"
+          ]
+        }
+      ],
+      "classicPage": "ekip-23.html"
+    },
+    {
+      "id": "21",
+      "name": "Gürgel Özver",
+      "role": "",
+      "email": "gurgelozver (@) babun.org",
+      "photo": "../img/ekipBios/21.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Yara Makyajı"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Figüran"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-21.html"
+    },
+    {
+      "id": "10",
+      "name": "Hasan Ali Ertuğrul",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/10.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Set Fotoğrafçısı"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Set Ekibi"
+          ]
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Set Kurulumu / Set Production"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-10.html"
+    },
+    {
+      "id": "15",
+      "name": "Hayrettin Baran",
+      "role": "",
+      "email": "hbaran (@) babun.org",
+      "photo": "../img/ekipBios/15.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-15.html"
+    },
+    {
+      "id": "5",
+      "name": "Kaya Paşavul",
+      "role": "",
+      "email": "kaya (@) babun.org",
+      "photo": "../img/ekipBios/5.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Set Ekibi"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "6",
+          "title": "LEKE",
+          "roles": [
+            "Görüntü Yönetmeni"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Çekim Ekibi",
+            "Set Kurulumu"
+          ]
+        }
+      ],
+      "dubCredits": [
+        "CÜZDAN",
+        "KORKU"
+      ],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        },
+        {
+          "workId": "1",
+          "title": "ANİMA - El Kadar Bir Kız",
+          "roles": [
+            "Set Ekibi"
+          ]
+        }
+      ],
+      "classicPage": "ekip-5.html"
+    },
+    {
+      "id": "20",
+      "name": "M. Can Tanyeli",
+      "role": "Tasarım",
+      "email": "tanyeli (@) babun.org",
+      "photo": "../img/ekipBios/20.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": []
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": []
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": []
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": []
+        },
+        {
+          "projectId": "12",
+          "title": "PATINA",
+          "roles": [
+            "Yönetmen / Directed by"
+          ]
+        },
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Teşekkürler"
+          ]
+        }
+      ],
+      "dubCredits": [
+        "DEDE",
+        "TAYİN",
+        "BAŞVURU",
+        "FILM"
+      ],
+      "workCredits": [],
+      "classicPage": "ekip-20.html"
+    },
+    {
+      "id": "24",
+      "name": "Mehmet Durgel",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/24.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Figüran",
+            "3D Animasyon",
+            "Set Ekibi"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Çekim Ekibi",
+            "Set Kurulumu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-24.html"
+    },
+    {
+      "id": "28",
+      "name": "Meriç Marşoğlu",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/28.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Oyuncular / Cast"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-28.html"
+    },
+    {
+      "id": "30",
+      "name": "Müge Apaydın",
+      "role": "",
+      "email": "mugeapaydin (@) babun.org",
+      "photo": "../img/ekipBios/30.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Çekim Ekibi"
+          ]
+        }
+      ],
+      "dubCredits": [
+        "BABAM",
+        "KORKU"
+      ],
+      "workCredits": [],
+      "classicPage": "ekip-30.html"
+    },
+    {
+      "id": "4",
+      "name": "Murat Yüceşan",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/4.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Oyuncu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-4.html"
+    },
+    {
+      "id": "18",
+      "name": "Okan Güler",
+      "role": "Fotoğrafçı",
+      "email": "",
+      "photo": "../img/ekipBios/18.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu",
+            "Görüntü Yönetmeni"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Görüntü Yönetmeni"
+          ]
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": [
+            "Oyuncu",
+            "Görüntü Yönetmeni"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Görüntü Yönetmeni"
+          ]
+        },
+        {
+          "projectId": "12",
+          "title": "PATINA",
+          "roles": [
+            "Ekip / Crew"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [
+        {
+          "workId": "6",
+          "title": "NIKKEN",
+          "roles": [
+            "Görüntü Yönetmeni"
+          ]
+        },
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Görüntü Yönetmeni",
+            "Oyuncular"
+          ]
+        },
+        {
+          "workId": "3",
+          "title": "ALCATEL-LUCENT KARİYER GÜNLERİ",
+          "roles": [
+            "Görüntü Yönetmeni"
+          ]
+        },
+        {
+          "workId": "1",
+          "title": "ANİMA - El Kadar Bir Kız",
+          "roles": [
+            "Görüntü Yönetmeni"
+          ]
+        }
+      ],
+      "classicPage": "ekip-18.html"
+    },
+    {
+      "id": "13",
+      "name": "Ömer Orhon",
+      "role": "",
+      "email": "oorhon (@) babun.org",
+      "photo": "../img/ekipBios/13.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "1",
+          "title": "SONSUZ",
+          "roles": [
+            "Yönetmen",
+            "Senaryo"
+          ]
+        },
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": []
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Set Fotoğrafçısı"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Set Fotoğrafçısı"
+          ]
+        },
+        {
+          "projectId": "6",
+          "title": "LEKE",
+          "roles": [
+            "Set Fotoğrafçısı"
+          ]
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": [
+            "Set Fotoğrafçısı"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Set Fotoğrafçısı",
+            "Kamera Arkası Kameramanı"
+          ]
+        },
+        {
+          "projectId": "12",
+          "title": "PATINA",
+          "roles": [
+            "Ekip / Crew"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        }
+      ],
+      "classicPage": "ekip-13.html"
+    },
+    {
+      "id": "9",
+      "name": "Onur Ereren",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/9.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "1",
+          "title": "SONSUZ",
+          "roles": [
+            "Senaryo",
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Oyuncu",
+            "Müzik"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu",
+            "Müzik",
+            "Yönetmen Yardımcısı",
+            "Kostüm Tasarımı",
+            "Kamera Arkası"
+          ]
+        },
+        {
+          "projectId": "6",
+          "title": "LEKE",
+          "roles": [
+            "Ses Efektleri"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Set Amiri",
+            "Çekim Ekibi",
+            "Set Kurulumu",
+            "Kamera Arkası Kameramanı"
+          ]
+        }
+      ],
+      "dubCredits": [
+        "CÜZDAN"
+      ],
+      "workCredits": [],
+      "classicPage": "ekip-9.html"
+    },
+    {
+      "id": "6",
+      "name": "Orçun Kayhan",
+      "role": "3D Modelleme",
+      "email": "",
+      "photo": "../img/ekipBios/6.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Oyuncu",
+            "Görsel Efektler"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "6",
+          "title": "LEKE",
+          "roles": [
+            "Oyuncu",
+            "Görüntü Yönetmeni"
+          ]
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": [
+            "Oyuncu",
+            "Set Ekibi"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Modelleme",
+            "Kaplamalar",
+            "Çekim Ekibi"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        }
+      ],
+      "classicPage": "ekip-6.html"
+    },
+    {
+      "id": "25",
+      "name": "Rengin Ertekin",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/25.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Kostüm Tasarımı"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Oyuncu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Oyuncular"
+          ]
+        }
+      ],
+      "classicPage": "ekip-25.html"
+    },
+    {
+      "id": "19",
+      "name": "Tardu Demirel",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/19.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Görüntü Yönetmeni",
+            "Yönetmen Yardımcısı",
+            "Figüran"
+          ]
+        },
+        {
+          "projectId": "5",
+          "title": "FİDYE",
+          "roles": [
+            "Oyuncu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-19.html"
+    },
+    {
+      "id": "7",
+      "name": "Ziya Zengi",
+      "role": "Tasarım",
+      "email": "zzengi (@) babun.org",
+      "photo": "../img/ekipBios/7.jpg",
+      "listedInSidebar": true,
+      "shortFilmCredits": [
+        {
+          "projectId": "2",
+          "title": "LADY X - BÖLÜM 12",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "EKİP 42",
+          "roles": [
+            "Oyuncu"
+          ]
+        },
+        {
+          "projectId": "7",
+          "title": "MAKAS",
+          "roles": [
+            "Set Ekibi"
+          ]
+        },
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Plastik Makyaj",
+            "Kaplamalar",
+            "Grafikerler",
+            "Silah Eğitmeni",
+            "Çekim Ekibi",
+            "Set Kurulumu",
+            "Kamera Arkası Kameramanı",
+            "Hakimiyetfilm.com"
+          ]
+        },
+        {
+          "projectId": "12",
+          "title": "PATINA",
+          "roles": [
+            "Ekip / Crew"
+          ]
+        }
+      ],
+      "dubCredits": [
+        "CÜZDAN",
+        "KURBAĞA",
+        "DEDE",
+        "TAYİN",
+        "BAKKAL",
+        "İSTEK",
+        "AYI",
+        "DURAK",
+        "BABAM",
+        "DOST",
+        "KORKU",
+        "ÇİFTLİK",
+        "YAZLIK",
+        "BAŞVURU",
+        "FILM",
+        "GÖKDELEN"
+      ],
+      "workCredits": [
+        {
+          "workId": "6",
+          "title": "NIKKEN",
+          "roles": [
+            "İkinci Yönetmen",
+            "Flash Animasyon"
+          ]
+        },
+        {
+          "workId": "5",
+          "title": "ÇİLEKEŞ - Siyah",
+          "roles": [
+            "Yönetmen",
+            "Oyuncular"
+          ]
+        },
+        {
+          "workId": "3",
+          "title": "ALCATEL-LUCENT KARİYER GÜNLERİ",
+          "roles": [
+            "Yönetmen Yardımcısı"
+          ]
+        }
+      ],
+      "classicPage": "ekip-7.html"
+    },
+    {
+      "id": "14",
+      "name": "Erencan Ereren",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/14.jpg",
+      "listedInSidebar": false,
+      "shortFilmCredits": [
+        {
+          "projectId": "2",
+          "title": "Lady X - Bölüm 12",
+          "roles": [
+            "Müzik"
+          ]
+        },
+        {
+          "projectId": "4",
+          "title": "Ekip 42",
+          "roles": [
+            "Oyuncu",
+            "Müzik"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-14.html"
+    },
+    {
+      "id": "34",
+      "name": "Ayşin Özbörçek",
+      "role": "Halkla İlişkiler",
+      "email": "aozborcek (@) babun.org",
+      "photo": null,
+      "listedInSidebar": false,
+      "shortFilmCredits": [
+        {
+          "projectId": "8",
+          "title": "HAKİMİYET",
+          "roles": [
+            "Yönetmen Yardımcısı / Assistant Director",
+            "Kostüm Sorumlusu / Costume Supervisor",
+            "Çekim Ekibi / Crew",
+            "Set Kurulumu / Set Production",
+            "Halkla İlişkiler / Public Relations"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-34.html"
+    },
+    {
+      "id": "8",
+      "name": "Can Burak Çilingir",
+      "role": "",
+      "email": "",
+      "photo": "../img/ekipBios/8.jpg",
+      "listedInSidebar": false,
+      "shortFilmCredits": [
+        {
+          "projectId": "2",
+          "title": "Lady X - Bölüm 12",
+          "roles": [
+            "Oyuncu"
+          ]
+        }
+      ],
+      "dubCredits": [],
+      "workCredits": [],
+      "classicPage": "ekip-8.html"
+    }
+  ],
+  "dubIdByTitle": {
+    "film": "film",
+    "ciftlik": "ciftlik",
+    "gokdelen": "gokdelen",
+    "korku": "korku",
+    "basvuru": "basvuru",
+    "dost": "dost",
+    "yazlik": "yazlik",
+    "babam": "babam",
+    "durak": "durak",
+    "tayin": "tayin",
+    "ayi": "ayi",
+    "dede": "dede",
+    "istek": "istek",
+    "kurbaga": "kurbaga",
+    "bakkal": "bakkal",
+    "cuzdan": "cuzdan"
+  },
+  "editorial": {
+    "tr": [
+      "Herkes gibi zaman zaman \"Aklımda çok güzel şeyler var, ah bir başlayabilsem\"   diyen insanlar olarak bir araya gelip kurduk Babun Film'i. Bu da birbirimizi   dürterek \"Hadi yap artık şu aklındakini\" dememiz, birbirimizin lokomotifi   olmamız anlamına geldi. Şu an içinde bulunduğunuz sitenin amacı da bu noktada   aklımızdakilerden görüntüye dökebildiklerimizi insanlarla paylaşma ihtiyacı   oluyor.",
+      "İlk adımlarını atmış, hızını almış ve yavaş yavaş dizlerini daha çok bükmeye başlayan bir ekip adına kelimelere dökebileceğim çok fazla bir şey   yok aslında. Bizim adımıza konuşacak olanlar yaptıklarımız ve yapacaklarımız   olacak ne de olsa."
+    ],
+    "en": [
+      "We are people just like everyone else; thinking \"I have very beautiful things in my mind, if only I could start\" from time to time. As such people, we came together and founded Babun Film. And this means saying \"Now go ahead and do what you think\" to each other, being a locomotive for every one of us. This site you are currently visiting is the need to display what we could produce.",
+      "There is not much I can say about a crew that took a few steps, started walking and finally beginning to run. What we will do is what will speak for us."
+    ]
+  },
+  "news": {
+    "tr": [
+      {
+        "title": "Yeni Seslendirme",
+        "date": "08/11/2010",
+        "body": "2 senelik bir aradan sonra gerceklestirdigimiz ilk seslendirme olan \"Film\" yayinda."
+      },
+      {
+        "title": "Patina Yayında",
+        "date": "27/09/2010",
+        "body": "Hakimiyet'ten bu yana produksiyonunu ekip olarak tamamladığımız ilk iş olan Patina, Kısa Filmler bölümümüzde yayına girdi."
+      },
+      {
+        "title": "Babun Film Özel Gösterimi",
+        "date": "20/09/2010",
+        "body": "26 Eylul Pazar, 14-16 saatleri arasinda Beyoglu sinemasi'nda ITSFF kapsaminda Babun Film ozel gosterimi olacak, filmlerden kliplere,aralarda seslendirmelere kadar cogu isimizin yayinlanacagi gosterimin pesinden bir de soylesi yapılacaktır. Herkesi bekliyoruz."
+      },
+      {
+        "title": "Alican Serbest Compositing Showreel'i Güncellendi",
+        "date": "31/03/2010",
+        "body": "Alican Serbest'in Compositing Showreel'i 2009 işleri ile güncellendi."
+      },
+      {
+        "title": "\"Çiçek\" klibi sitemizde",
+        "date": "01/09/2009",
+        "body": "Post prodüksiyonunu yapmış olduğumuz \"Çiçek\", İşler bölümüne eklendi."
+      }
+    ],
+    "en": [
+      {
+        "title": "Patina is online",
+        "date": "27/09/2010",
+        "body": "Patina,the first video we've produced as a group in Babun Film since Domination,is now online in our Short Films section."
+      },
+      {
+        "title": "Babun Film Screening",
+        "date": "20/09/2010",
+        "body": "A special Babun Film screening followed by a Q&A will be held in ITSFF on 26th Sep. 2pm at Beyoglu Theatre."
+      },
+      {
+        "title": "Alican Serbest Compositing Showreel is Updated",
+        "date": "31/03/2010",
+        "body": "Alican Serbest's Compositing Reel has been updated with his latest works from 2009."
+      },
+      {
+        "title": "Music video \"Cicek\" is online",
+        "date": "01/09/2009",
+        "body": "Music video \"Cicek\", which has post production work made by us, is now online in our Works section."
+      }
+    ]
+  },
+  "about": {
+    "tr": [
+      "Babun, bilineceği üzere, ismini bir süreliğine ödünç aldığımız bir maymun   türü... aslında biraz uzun bir süreliğine ödünç aldığımız bir maymun   türü.",
+      "Babun Film ekibi, sinema konusunda farklı ve orijinal işler ortaya   koyabileceğini düşünen insanların bir araya gelmesiyle oluşmuş, öncelikli amacı   kaliteli çalışmalar yapmak olan bir ekiptir.",
+      "Proje bazlı çalışan ekipte   herkes başarılı olabileceğine inandığı görevi almaktadır. Bir projede oyuncu   olan bir kişi bir başka projede yönetmen olabilmektedir.",
+      "Ekip, üyelerinin   gerçekleştirdiği film çalışmalarını yayınlamak üzere kurulan web sitesinden   insanlara erişmekte, hazırlanma aşamasındaki projelerle ilgili haberleri de yine   web sitesinden duyurmaktadır."
+    ],
+    "en": [
+      "As you know, Babun is a kind of a monkey which we borrowed it's name from.",
+      "Babun Film is a group of people, came together by the belief of ability to make different and original works in cinema. It's main purpose is to create high quality movies.",
+      "Our team is project based and people take duties which they think they are capable of doing."
+    ],
+    "photos": [
+      {
+        "full": "../img/babunFilm/bf1.JPG",
+        "thumb": "../img/babunFilm/bf1.JPG",
+        "caption": "Babun Film — Set"
+      },
+      {
+        "full": "../img/babunFilm/bf2.JPG",
+        "thumb": "../img/babunFilm/tmb/bf2_tmb.jpg",
+        "caption": "Babun Film — Kamera Arkası"
+      },
+      {
+        "full": "../img/babunFilm/bf3.JPG",
+        "thumb": "../img/babunFilm/tmb/bf3_tmb.jpg",
+        "caption": "Babun Film — Ekip"
+      },
+      {
+        "full": "../img/babunFilm/bf4.JPG",
+        "thumb": "../img/babunFilm/tmb/bf4_tmb.jpg",
+        "caption": "Babun Film — Prodüksiyon"
+      }
+    ]
+  },
+  "faq": {
+    "tr": [
+      {
+        "q": "Videolarda ses duyuyorum ancak görüntü alamıyorum",
+        "a": "Bu durumda sisteminizde gerekli codecler yüklü değil demektir. www.divx.com adresinden gerekli Divx codec'ini indirip kurarak bu sorundan kurtulabilirsiniz."
+      },
+      {
+        "q": "Kısa filmlerinizi izleyemiyorum",
+        "a": "İndirdiğiniz filmleri açmakta sorun yaşıyorsanız sisteminizde Quicktime Player'ın yüklü olduğundan emin olmalısınız. Eğer yüklü değilse http://www.apple.com/quicktime adresinden indirip kurabilirsiniz."
+      },
+      {
+        "q": "Babun Film ekibine katılım şartları nelerdir?",
+        "a": "Ekibimize katılmak için ana şart olarak sinema ile ilgili en az bir alanda ilgili ve bilgili ya da deneyim sahibi olunması gerekmektedir. İletişim sayfamızdaki katılım formunu doldurmanız sonrasında uygun görüldüğü takdirde sizinle iletişime geçilecektir."
+      }
+    ],
+    "en": [
+      {
+        "q": "I can hear your videos but can't watch them",
+        "a": "That means you don't have the required video codecs installed in your system. You can install the required Divx codec after you download it from www.divx.com."
+      },
+      {
+        "q": "I can't hear and watch your short movies",
+        "a": "Make sure that you have Quicktime Player installed in your computer. If not, you can download it from http://www.apple.com/quicktime."
+      },
+      {
+        "q": "How can I join your team?",
+        "a": "Knowledge or experience on a subject related with Cinema is the biggest requirement on joining Babun Film. You can fill the form in our Contact page and we will contact you."
+      }
+    ]
+  }
+}

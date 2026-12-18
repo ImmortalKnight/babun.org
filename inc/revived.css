@@ -102,6 +102,19 @@ table[background*="cebel"] {
   color: #EA2100;
   text-decoration: none;
 }
+.babun-nav-v2:link,
+.babun-nav-v2:visited {
+  top: -1px;
+  padding: 0 6px;
+  border: 1px solid #8c993c;
+  border-radius: 2px;
+  background: #f6f7f1;
+  color: #5c6622;
+}
+.babun-nav-v2:hover {
+  background: #8c993c;
+  color: #FFFFFF;
+}
 
 .babun-nav-main:link,
 .babun-nav-main:visited {

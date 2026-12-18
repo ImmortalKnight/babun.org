@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Babun Film — v2</title>
+  <meta name="description" content="Babun Film — Modern Edition archival tribute (short films, works, 1080p remastered comedy dubs, crew & history).">
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('babun-v2-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="v2.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-top">
+        <a class="brand-link" href="#/" aria-label="Babun Film">
+          <img class="brand-logo" src="../img/nav/babun-logo.svg" alt="Babun Film" width="254" height="78">
+          <span class="brand-badge"><sup class="brand-badge-sup">*</sup>v2</span>
+        </a>
+        <div class="utility-bar" id="utility-bar">
+          <a class="util-pill util-pill-classic" id="classic-link" href="../index.html" title="2006 Klasik Sürüm">2006</a>
+          <button type="button" class="util-pill" id="lang-toggle" aria-label="Dil değiştir">ENGLISH</button>
+          <button type="button" class="util-pill util-pill-icon" id="theme-toggle" aria-label="Tema değiştir" title="Karanlık Mod">
+            <span class="theme-icon" id="theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="main-nav" aria-label="Ana Menü">
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">☰ MENÜ</button>
+        <div class="main-nav-inner" id="main-nav-links"></div>
+      </nav>
+    </header>
+
+    <main class="site-main" id="app" aria-live="polite">
+      <div class="archive-notice">Yükleniyor…</div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-ribbon" id="footer-copy">
+        Bu sitede yer alan tüm içerik <strong>Babun Film</strong>'e aittir, kaynak göstermeksizin kullanılamaz.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Cinema Theater Screening Modal -->
+  <div class="theater-modal" id="theater-modal" aria-hidden="true">
+    <div class="theater-backdrop" data-close-theater></div>
+    <div class="theater-dialog" role="dialog" aria-modal="true" aria-labelledby="theater-title">
+      <div class="theater-header">
+        <div class="theater-title-group">
+          <h2 class="theater-title" id="theater-title">VIDEO</h2>
+          <span class="theater-sub" id="theater-sub"></span>
+        </div>
+        <button type="button" class="theater-close" data-close-theater aria-label="Kapat">✕</button>
+      </div>
+      <div class="theater-stage">
+        <video class="theater-video" id="theater-video" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="theater-controls-bar">
+        <div class="sub-pills" id="theater-subs"></div>
+        <div class="theater-nav-actions" id="theater-actions"></div>
+      </div>
+      <div class="theater-meta-strip" id="theater-meta"></div>
+    </div>
+  </div>
+
+  <!-- Photo & Concept Art Lightbox -->
+  <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true">
+    <div class="theater-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+      <div class="theater-header">
+        <div class="theater-title-group">
+          <h2 class="theater-title" id="lightbox-caption">FOTOĞRAF</h2>
+          <span class="theater-sub" id="lightbox-counter"></span>
+        </div>
+        <button type="button" class="theater-close" data-close-lightbox aria-label="Kapat">✕</button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Önceki">‹</button>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Sonraki">›</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="v2.js"></script>
+</body>
+</html>
