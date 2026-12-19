@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:42:10.723Z",
+  "generatedAt": "2026-12-19T00:33:14.007Z",
   "showcase": [
     {
       "title": "Hakimiyet",
@@ -19,9 +19,9 @@
       "img": "../img/icons/bumblebee_indir.jpg",
       "subtitleTr": "Mesut Uğurel · Müzik Klibi",
       "subtitleEn": "Mesut Uğurel · Music Video",
-      "hdImg": "../img/icons/bumblebee_indir.jpg",
-      "hasVideo": false,
-      "primaryVideo": null
+      "hdImg": "thumbs/vid-bumblebee-tr.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/bumblebee-tr.webm"
     },
     {
       "title": "Fidye",
@@ -41,9 +41,9 @@
       "img": "../img/shortsPics/elkadar.jpg",
       "subtitleTr": "Müzik Klibi · Post Prodüksiyon",
       "subtitleEn": "Music Video · Post Production",
-      "hdImg": "../img/shortsPics/elkadar.jpg",
-      "hasVideo": false,
-      "primaryVideo": null
+      "hdImg": "thumbs/vid-elkadar-tr.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/elkadar-tr.webm"
     },
     {
       "title": "Lady X — Bölüm 12",
@@ -52,9 +52,9 @@
       "img": "../img/shortsPics/ladyx.jpg",
       "subtitleTr": "Kısa Film · Aksiyon",
       "subtitleEn": "Short Film · Action",
-      "hdImg": "../img/shortsPics/ladyx.jpg",
-      "hasVideo": false,
-      "primaryVideo": null
+      "hdImg": "thumbs/vid-ladyx-tr.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/ladyx-tr.webm"
     },
     {
       "title": "Kurnaz — Çiçek",
@@ -74,9 +74,9 @@
       "img": "../img/shortsPics/eject.jpg",
       "subtitleTr": "Kısa Film",
       "subtitleEn": "Short Film",
-      "hdImg": "../img/shortsPics/eject.jpg",
-      "hasVideo": false,
-      "primaryVideo": null
+      "hdImg": "thumbs/vid-eject-tr.jpg",
+      "hasVideo": true,
+      "primaryVideo": "../videos/eject-tr.webm"
     },
     {
       "title": "Leke",
@@ -187,6 +187,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "projesayfasi-12.html"
     },
@@ -209,6 +210,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "kisafilmler.html"
     },
@@ -222,10 +224,18 @@
       "wip": false,
       "icon": "../img/icons/alarmistanbul_indir.jpg",
       "heroImg": "../img/icons/alarmistanbul_indir.jpg",
-      "poster": null,
+      "poster": "thumbs/vid-alarmistanbul-tr.jpg",
       "synopsisTr": "Efe Erdoğan'ın Prodigy'den Big Gun Down şarkısı üzerine hazırladığı klip çalışması.",
       "synopsisEn": "Unofficial Music Video for Prodigy's Big Gun Down by Efe Erdogan.",
-      "videos": [],
+      "videos": [
+        {
+          "src": "../videos/alarmistanbul-tr.webm",
+          "title": "Alarm Istanbul",
+          "poster": "thumbs/vid-alarmistanbul-tr.jpg",
+          "durationSec": 262,
+          "duration": "4:22"
+        }
+      ],
       "credits": [
         {
           "role": "Yönetmen",
@@ -244,6 +254,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "projesayfasi-9.html"
     },
@@ -660,6 +671,7 @@
       ],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": "http://www.hakimiyetfilm.com",
       "classicPage": "projesayfasi-8.html"
     },
@@ -787,6 +799,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "projesayfasi-7.html"
     },
@@ -877,6 +890,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "projesayfasi-6.html"
     },
@@ -998,6 +1012,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "projesayfasi-5.html"
     },
@@ -1287,6 +1302,7 @@
       "drawings": [],
       "musicNote": "Ekip 42'nin kapanış parçası, Söz ve Müzikleri Burak Mağralı'ya ait olan \"Bilirdik Bilmezdik\", Golatkin tarafından hazırlandı.\n\nFilmin sonunda yalnızca ilk 1.5 dakikası bulunan şarkının tamamını buradan indirebilirsiniz:\n\nGolatkin - Bilirdik Bilmezdik (arşivde yok)",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "projesayfasi-4.html"
     },
@@ -1300,10 +1316,18 @@
       "wip": false,
       "icon": "../img/icons/eject_indir.jpg",
       "heroImg": "../img/shortsPics/eject.jpg",
-      "poster": "../img/shortsPics/eject.jpg",
+      "poster": "thumbs/vid-eject-tr.jpg",
       "synopsisTr": "Basit bir istek, açılmayan bir sürücü, sonsuz bir inat!\n\nEfe Erdoğan'ın ilk kısa filmi.",
       "synopsisEn": "",
-      "videos": [],
+      "videos": [
+        {
+          "src": "../videos/eject-tr.webm",
+          "title": "Eject",
+          "poster": "thumbs/vid-eject-tr.jpg",
+          "durationSec": 191,
+          "duration": "3:11"
+        }
+      ],
       "credits": [
         {
           "role": "Yönetmen",
@@ -1316,6 +1340,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "projesayfasi-3.html"
     },
@@ -1329,10 +1354,18 @@
       "wip": false,
       "icon": "../img/icons/ladyx_indir.jpg",
       "heroImg": "../img/shortsPics/ladyx.jpg",
-      "poster": "../img/shortsPics/ladyx.jpg",
+      "poster": "thumbs/vid-ladyx-tr.jpg",
       "synopsisTr": "Lady X, uluslararası bir web dizisi. Konu Lady X kod adlı ajanın dünyayı dolaşarak, farklı ülkelerden çeşitli eşyaları toplaması üzerine kurulu. Her bölüm dünyanın dört bir yanından projeye dahil olan farklı yönetmenler tarafından çekilmekte.\n\nBabun Film, Bölüm 12'yi çekme görevini almış olan ekipti.",
       "synopsisEn": "",
-      "videos": [],
+      "videos": [
+        {
+          "src": "../videos/ladyx-tr.webm",
+          "title": "Lady X - Bölüm 12",
+          "poster": "thumbs/vid-ladyx-tr.jpg",
+          "durationSec": 420,
+          "duration": "7:00"
+        }
+      ],
       "credits": [
         {
           "role": "Yönetmen",
@@ -1525,6 +1558,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": "http://roger3d.tripod.com",
       "classicPage": "projesayfasi-2.html"
     },
@@ -1585,6 +1619,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "projesayfasi-1.html"
     }
@@ -1609,6 +1644,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": "../alicanserbest_compreel_breakdown.pdf",
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "issayfasi-9.html"
     },
@@ -1664,6 +1700,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "issayfasi-8.html"
     },
@@ -1717,6 +1754,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "issayfasi-6.html"
     },
@@ -1730,10 +1768,18 @@
       "wip": false,
       "icon": "../img/icons/siyah_indir.jpg",
       "heroImg": "../img/icons/siyah_indir.jpg",
-      "poster": null,
+      "poster": "thumbs/vid-siyah-tr.jpg",
       "synopsisTr": "Çilekeş'in Siyah isimli şarkısına klip, ilk yönetmenliğini yapan Ziya Zengi tarafından çekildi. Şarkı aynı zamanda Hakimiyet'in sonunda çalmakta olduğundan ötürü klip içeriği, film ile alakalı kuruldu.",
       "synopsisEn": "",
-      "videos": [],
+      "videos": [
+        {
+          "src": "../videos/siyah-tr.webm",
+          "title": "Çilekeş - Siyah",
+          "poster": "thumbs/vid-siyah-tr.jpg",
+          "durationSec": 287,
+          "duration": "4:47"
+        }
+      ],
       "credits": [
         {
           "role": "Yönetmen",
@@ -1791,6 +1837,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "issayfasi-5.html"
     },
@@ -1804,10 +1851,18 @@
       "wip": false,
       "icon": "../img/icons/bumblebee_indir.jpg",
       "heroImg": "../img/icons/bumblebee_indir.jpg",
-      "poster": "../img/icons/bumblebee_indir.jpg",
+      "poster": "thumbs/vid-bumblebee-tr.jpg",
       "synopsisTr": "Gitarist Mesut Uğurel'in en son üzerinde çalıştığı proje, Flight of the Bumblebee * adlı eserin uyarlaması olan \"Bellydance of the Bumblebee\" parcasina, Mesut Uğurel'in tanitimi amacıyla klip çekildi.\n\n*\"The Flight of the Bumblebee\" 1899-1900 yıllarında Nikolai Rimsky-Korsakov tarafından The Tale of Tsar Saltan adlı operası için düzenlenmiş bir eserdir.",
       "synopsisEn": "",
-      "videos": [],
+      "videos": [
+        {
+          "src": "../videos/bumblebee-tr.webm",
+          "title": "Mesut Uğurel - The Bellydance Of The Bumblebee",
+          "poster": "thumbs/vid-bumblebee-tr.jpg",
+          "durationSec": 204,
+          "duration": "3:24"
+        }
+      ],
       "credits": [
         {
           "role": "Yönetmen",
@@ -1833,6 +1888,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "issayfasi-4.html"
     },
@@ -1880,6 +1936,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "issayfasi-3.html"
     },
@@ -1893,10 +1950,18 @@
       "wip": false,
       "icon": "../img/icons/elkadar_indir.jpg",
       "heroImg": "../img/shortsPics/elkadar.jpg",
-      "poster": "../img/shortsPics/elkadar.jpg",
+      "poster": "thumbs/vid-elkadar-tr.jpg",
       "synopsisTr": "Anima'nın \"El Kadar Bir Kız\" isimli şarkılarına çekilen klibin produksiyonu Babun Film tarafindan gerceklestirildi.",
       "synopsisEn": "",
-      "videos": [],
+      "videos": [
+        {
+          "src": "../videos/elkadar-tr.webm",
+          "title": "Anima - El Kadar Bir Kız",
+          "poster": "thumbs/vid-elkadar-tr.jpg",
+          "durationSec": 261,
+          "duration": "4:21"
+        }
+      ],
       "credits": [
         {
           "role": "Görüntü Yönetmeni",
@@ -1929,6 +1994,7 @@
       "drawings": [],
       "musicNote": "",
       "pdfBreakdown": null,
+      "externalVideoUrl": null,
       "externalUrl": null,
       "classicPage": "issayfasi-1.html"
     },
@@ -2015,43 +2081,6 @@
       "classicPage": "seslendirmeler.html"
     },
     {
-      "id": "ciftlik",
-      "title": "ÇİFTLİK",
-      "video": "../videos/ciftlik.webm",
-      "icon": "../img/icons/ciftlik_indir.jpg",
-      "poster": "thumbs/dub-ciftlik.jpg",
-      "durationSec": 164,
-      "duration": "2:44",
-      "cast": "Ziya Zengi (Jack Twist), Efe Erdoğan (Ennis Del Mar)",
-      "editor": "Alican Serbest",
-      "sourceFilm": "Brokeback Mountain",
-      "remasterTitle": "Brokeback Mountain (2005)",
-      "remasterNotes": "Lakeside final argument by pickup trucks.",
-      "youtube": null,
-      "subtitles": [
-        {
-          "key": "tr",
-          "srclang": "tr",
-          "label": "Türkçe",
-          "src": "../subtitles/ciftlik.tr.vtt"
-        },
-        {
-          "key": "en-gag",
-          "srclang": "en",
-          "label": "English",
-          "src": "../subtitles/ciftlik.en-gag.vtt"
-        },
-        {
-          "key": "en-orig",
-          "srclang": "en",
-          "label": "English (Original)",
-          "src": "../subtitles/ciftlik.en-orig.vtt"
-        }
-      ],
-      "remastered": true,
-      "classicPage": "seslendirmeler.html"
-    },
-    {
       "id": "gokdelen",
       "title": "GÖKDELEN",
       "video": "../videos/gokdelen.webm",
@@ -2083,43 +2112,6 @@
           "srclang": "en",
           "label": "English (Original)",
           "src": "../subtitles/gokdelen.en-orig.vtt"
-        }
-      ],
-      "remastered": true,
-      "classicPage": "seslendirmeler.html"
-    },
-    {
-      "id": "korku",
-      "title": "KORKU",
-      "video": "../videos/korku.webm",
-      "icon": "../img/icons/korku_indir.jpg",
-      "poster": "thumbs/dub-korku.jpg",
-      "durationSec": 85,
-      "duration": "1:25",
-      "cast": "Efe Erdoğan (Sayid), Ziya Zengi (Sawyer), Müge Apaydın (Shannon), Alican Serbest (Charlie), Dolun Baştopçu (Kate), Kaya Paşavul (Boone)",
-      "editor": "Alican Serbest",
-      "sourceFilm": "\"Lost\" - 1. Sezon 3. Bölüm",
-      "remasterTitle": "Lost S01E03",
-      "remasterNotes": "Nighttime beach campfire; full episode ~43 min.",
-      "youtube": null,
-      "subtitles": [
-        {
-          "key": "tr",
-          "srclang": "tr",
-          "label": "Türkçe",
-          "src": "../subtitles/korku.tr.vtt"
-        },
-        {
-          "key": "en-gag",
-          "srclang": "en",
-          "label": "English",
-          "src": "../subtitles/korku.en-gag.vtt"
-        },
-        {
-          "key": "en-orig",
-          "srclang": "en",
-          "label": "English (Original)",
-          "src": "../subtitles/korku.en-orig.vtt"
         }
       ],
       "remastered": true,
@@ -2163,43 +2155,6 @@
       "classicPage": "seslendirmeler.html"
     },
     {
-      "id": "dost",
-      "title": "DOST",
-      "video": "../videos/dost.webm",
-      "icon": "../img/icons/dost_indir.jpg",
-      "poster": "thumbs/dub-dost.jpg",
-      "durationSec": 82,
-      "duration": "1:22",
-      "cast": "Ziya Zengi (Agent Smith), Efe Erdoğan (Morpheus)",
-      "editor": "Alican Serbest",
-      "sourceFilm": "The Matrix",
-      "remasterTitle": "The Matrix (1999)",
-      "remasterNotes": "Agent Smith interrogating Morpheus.",
-      "youtube": null,
-      "subtitles": [
-        {
-          "key": "tr",
-          "srclang": "tr",
-          "label": "Türkçe",
-          "src": "../subtitles/dost.tr.vtt"
-        },
-        {
-          "key": "en-gag",
-          "srclang": "en",
-          "label": "English",
-          "src": "../subtitles/dost.en-gag.vtt"
-        },
-        {
-          "key": "en-orig",
-          "srclang": "en",
-          "label": "English (Original)",
-          "src": "../subtitles/dost.en-orig.vtt"
-        }
-      ],
-      "remastered": true,
-      "classicPage": "seslendirmeler.html"
-    },
-    {
       "id": "yazlik",
       "title": "YAZLIK",
       "video": "../videos/yazlik.webm",
@@ -2231,6 +2186,117 @@
           "srclang": "en",
           "label": "English (Original)",
           "src": "../subtitles/yazlik.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "ciftlik",
+      "title": "ÇİFTLİK",
+      "video": "../videos/ciftlik.webm",
+      "icon": "../img/icons/ciftlik_indir.jpg",
+      "poster": "thumbs/dub-ciftlik.jpg",
+      "durationSec": 164,
+      "duration": "2:44",
+      "cast": "Ziya Zengi (Jack Twist), Efe Erdoğan (Ennis Del Mar)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Brokeback Mountain",
+      "remasterTitle": "Brokeback Mountain (2005)",
+      "remasterNotes": "Lakeside final argument by pickup trucks.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/ciftlik.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/ciftlik.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/ciftlik.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "korku",
+      "title": "KORKU",
+      "video": "../videos/korku.webm",
+      "icon": "../img/icons/korku_indir.jpg",
+      "poster": "thumbs/dub-korku.jpg",
+      "durationSec": 85,
+      "duration": "1:25",
+      "cast": "Efe Erdoğan (Sayid), Ziya Zengi (Sawyer), Müge Apaydın (Shannon), Alican Serbest (Charlie), Dolun Baştopçu (Kate), Kaya Paşavul (Boone)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "\"Lost\" - 1. Sezon 3. Bölüm",
+      "remasterTitle": "Lost S01E03",
+      "remasterNotes": "Nighttime beach campfire; full episode ~43 min.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/korku.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/korku.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/korku.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler.html"
+    },
+    {
+      "id": "dost",
+      "title": "DOST",
+      "video": "../videos/dost.webm",
+      "icon": "../img/icons/dost_indir.jpg",
+      "poster": "thumbs/dub-dost.jpg",
+      "durationSec": 82,
+      "duration": "1:22",
+      "cast": "Ziya Zengi (Agent Smith), Efe Erdoğan (Morpheus)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "The Matrix",
+      "remasterTitle": "The Matrix (1999)",
+      "remasterNotes": "Agent Smith interrogating Morpheus.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/dost.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/dost.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/dost.en-orig.vtt"
         }
       ],
       "remastered": true,
@@ -2311,43 +2377,6 @@
       "classicPage": "seslendirmeler-2.html"
     },
     {
-      "id": "tayin",
-      "title": "TAYİN",
-      "video": "../videos/tayin.webm",
-      "icon": "../img/icons/tayin_indir.jpg",
-      "poster": "thumbs/dub-tayin.jpg",
-      "durationSec": 155,
-      "duration": "2:35",
-      "cast": "Efe Erdoğan (Dutch), Ziya Zengi (Dillon), Can Tanyeli (General Phillips)",
-      "editor": "Alican Serbest",
-      "sourceFilm": "Predator",
-      "remasterTitle": "Predator (1987)",
-      "remasterNotes": "Camp briefing + Dutch/Dillon handshake; archived dub has hardcoded letterbox bars.",
-      "youtube": null,
-      "subtitles": [
-        {
-          "key": "tr",
-          "srclang": "tr",
-          "label": "Türkçe",
-          "src": "../subtitles/tayin.tr.vtt"
-        },
-        {
-          "key": "en-gag",
-          "srclang": "en",
-          "label": "English",
-          "src": "../subtitles/tayin.en-gag.vtt"
-        },
-        {
-          "key": "en-orig",
-          "srclang": "en",
-          "label": "English (Original)",
-          "src": "../subtitles/tayin.en-orig.vtt"
-        }
-      ],
-      "remastered": true,
-      "classicPage": "seslendirmeler-2.html"
-    },
-    {
       "id": "ayi",
       "title": "AYI",
       "video": "../videos/ayi.webm",
@@ -2379,43 +2408,6 @@
           "srclang": "en",
           "label": "English (Original)",
           "src": "../subtitles/ayi.en-orig.vtt"
-        }
-      ],
-      "remastered": true,
-      "classicPage": "seslendirmeler-2.html"
-    },
-    {
-      "id": "dede",
-      "title": "DEDE",
-      "video": "../videos/dede.webm",
-      "icon": "../img/icons/dede_indir.jpg",
-      "poster": "thumbs/dub-dede.jpg",
-      "durationSec": 77,
-      "duration": "1:17",
-      "cast": "Efe Erdoğan (Raiden), Ziya Zengi (Liu Kang), Can Tanyeli (Keşiş)",
-      "editor": "Alican Serbest",
-      "sourceFilm": "Mortal Kombat",
-      "remasterTitle": "Mortal Kombat (1995)",
-      "remasterNotes": "Shaolin courtyard Raiden/Liu Kang; 22 kHz ADPCM; 29% silence gaps.",
-      "youtube": null,
-      "subtitles": [
-        {
-          "key": "tr",
-          "srclang": "tr",
-          "label": "Türkçe",
-          "src": "../subtitles/dede.tr.vtt"
-        },
-        {
-          "key": "en-gag",
-          "srclang": "en",
-          "label": "English",
-          "src": "../subtitles/dede.en-gag.vtt"
-        },
-        {
-          "key": "en-orig",
-          "srclang": "en",
-          "label": "English (Original)",
-          "src": "../subtitles/dede.en-orig.vtt"
         }
       ],
       "remastered": true,
@@ -2459,43 +2451,6 @@
       "classicPage": "seslendirmeler-2.html"
     },
     {
-      "id": "kurbaga",
-      "title": "KURBAĞA",
-      "video": "../videos/kurbaga.webm",
-      "icon": "../img/icons/kurbaga_indir.jpg",
-      "poster": "thumbs/dub-kurbaga.jpg",
-      "durationSec": 69,
-      "duration": "1:09",
-      "cast": "Ziya Zengi (Dr. William Weir), Ziya Zengi (Cooper), Efe Erdogan (Kaptan Miller), Efe Erdogan (Dj), Alican Serbest (Justin)",
-      "editor": "Alican Serbest",
-      "sourceFilm": "Event Horizon",
-      "remasterTitle": "Event Horizon (1997)",
-      "remasterNotes": "Dr. Weir folding poster wormhole scene; 22 kHz ADPCM.",
-      "youtube": null,
-      "subtitles": [
-        {
-          "key": "tr",
-          "srclang": "tr",
-          "label": "Türkçe",
-          "src": "../subtitles/kurbaga.tr.vtt"
-        },
-        {
-          "key": "en-gag",
-          "srclang": "en",
-          "label": "English",
-          "src": "../subtitles/kurbaga.en-gag.vtt"
-        },
-        {
-          "key": "en-orig",
-          "srclang": "en",
-          "label": "English (Original)",
-          "src": "../subtitles/kurbaga.en-orig.vtt"
-        }
-      ],
-      "remastered": true,
-      "classicPage": "seslendirmeler-2.html"
-    },
-    {
       "id": "bakkal",
       "title": "BAKKAL",
       "video": "../videos/bakkal.webm",
@@ -2527,6 +2482,117 @@
           "srclang": "en",
           "label": "English (Original)",
           "src": "../subtitles/bakkal.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "tayin",
+      "title": "TAYİN",
+      "video": "../videos/tayin.webm",
+      "icon": "../img/icons/tayin_indir.jpg",
+      "poster": "thumbs/dub-tayin.jpg",
+      "durationSec": 155,
+      "duration": "2:35",
+      "cast": "Efe Erdoğan (Dutch), Ziya Zengi (Dillon), Can Tanyeli (General Phillips)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Predator",
+      "remasterTitle": "Predator (1987)",
+      "remasterNotes": "Camp briefing + Dutch/Dillon handshake; archived dub has hardcoded letterbox bars.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/tayin.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/tayin.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/tayin.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "dede",
+      "title": "DEDE",
+      "video": "../videos/dede.webm",
+      "icon": "../img/icons/dede_indir.jpg",
+      "poster": "thumbs/dub-dede.jpg",
+      "durationSec": 77,
+      "duration": "1:17",
+      "cast": "Efe Erdoğan (Raiden), Ziya Zengi (Liu Kang), Can Tanyeli (Keşiş)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Mortal Kombat",
+      "remasterTitle": "Mortal Kombat (1995)",
+      "remasterNotes": "Shaolin courtyard Raiden/Liu Kang; 22 kHz ADPCM; 29% silence gaps.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/dede.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/dede.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/dede.en-orig.vtt"
+        }
+      ],
+      "remastered": true,
+      "classicPage": "seslendirmeler-2.html"
+    },
+    {
+      "id": "kurbaga",
+      "title": "KURBAĞA",
+      "video": "../videos/kurbaga.webm",
+      "icon": "../img/icons/kurbaga_indir.jpg",
+      "poster": "thumbs/dub-kurbaga.jpg",
+      "durationSec": 69,
+      "duration": "1:09",
+      "cast": "Ziya Zengi (Dr. William Weir), Ziya Zengi (Cooper), Efe Erdogan (Kaptan Miller), Efe Erdogan (Dj), Alican Serbest (Justin)",
+      "editor": "Alican Serbest",
+      "sourceFilm": "Event Horizon",
+      "remasterTitle": "Event Horizon (1997)",
+      "remasterNotes": "Dr. Weir folding poster wormhole scene; 22 kHz ADPCM.",
+      "youtube": null,
+      "subtitles": [
+        {
+          "key": "tr",
+          "srclang": "tr",
+          "label": "Türkçe",
+          "src": "../subtitles/kurbaga.tr.vtt"
+        },
+        {
+          "key": "en-gag",
+          "srclang": "en",
+          "label": "English",
+          "src": "../subtitles/kurbaga.en-gag.vtt"
+        },
+        {
+          "key": "en-orig",
+          "srclang": "en",
+          "label": "English (Original)",
+          "src": "../subtitles/kurbaga.en-orig.vtt"
         }
       ],
       "remastered": true,
@@ -3943,20 +4009,20 @@
   ],
   "dubIdByTitle": {
     "film": "film",
-    "ciftlik": "ciftlik",
     "gokdelen": "gokdelen",
-    "korku": "korku",
     "basvuru": "basvuru",
-    "dost": "dost",
     "yazlik": "yazlik",
+    "ciftlik": "ciftlik",
+    "korku": "korku",
+    "dost": "dost",
     "babam": "babam",
     "durak": "durak",
-    "tayin": "tayin",
     "ayi": "ayi",
-    "dede": "dede",
     "istek": "istek",
-    "kurbaga": "kurbaga",
     "bakkal": "bakkal",
+    "tayin": "tayin",
+    "dede": "dede",
+    "kurbaga": "kurbaga",
     "cuzdan": "cuzdan"
   },
   "editorial": {

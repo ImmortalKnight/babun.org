@@ -23,12 +23,9 @@ table[background*="cebel"] {
   letter-spacing: -0.2px;
 }
 
-/* Keep 2-column dub & film cards aligned horizontally across left/right rows */
+/* Keep 2-column dub & film cards aligned horizontally across left/right stacks */
 .babun-dub-card {
-  height: auto;
-}
-.babun-dub-cell {
-  padding-bottom: 18px;
+  height: 184px;
 }
 .babun-film-card {
   height: 146px;

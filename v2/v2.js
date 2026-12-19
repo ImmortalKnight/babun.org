@@ -110,6 +110,8 @@
       backToList: '← Listeye Dön',
       pdfBreakdown: 'Compositing Breakdown PDF',
       extSite: 'Arşiv Web Sitesi',
+      extVideoBtn: '▶ Vimeo\'da İzle',
+      extVideoBadge: 'Harici Video (Vimeo)',
       noResults: 'Eşleşen kayıt bulunamadı.',
       // Crew profile
       shortFilmCredits: 'Kısa Filmler',
@@ -213,6 +215,8 @@
       backToList: '← Back to list',
       pdfBreakdown: 'Compositing Breakdown PDF',
       extSite: 'Archived Website',
+      extVideoBtn: '▶ Watch on Vimeo',
+      extVideoBadge: 'External Video (Vimeo)',
       noResults: 'No matching entries found.',
       shortFilmCredits: 'Short Films',
       workCredits: 'Works & Music Videos',
@@ -604,9 +608,10 @@
 
   // ---------- Short Films Listing ----------
   function renderFilms() {
+    var isPlayableItem = function (x) { return (x.videos && x.videos.length > 0) || !!x.externalVideoUrl; };
     var list = DATA.shortFilms.filter(function (f) {
-      if (STATE.filmFilter === 'playable' && !f.videos.length) return false;
-      if (STATE.filmFilter === 'wip' && f.videos.length) return false;
+      if (STATE.filmFilter === 'playable' && !isPlayableItem(f)) return false;
+      if (STATE.filmFilter === 'wip' && isPlayableItem(f)) return false;
       if (STATE.filmQuery) {
         var q = normName(STATE.filmQuery);
         var hay = normName(f.title + ' ' + f.genre + ' ' + f.director + ' ' + f.synopsisTr);
@@ -621,7 +626,7 @@
       '</div>' +
       '<div class="filter-bar">' +
         '<button type="button" class="filter-pill' + (STATE.filmFilter === 'all' ? ' is-active' : '') + '" data-film-filter="all">' + esc(t('filterAll')) + ' (' + DATA.shortFilms.length + ')</button>' +
-        '<button type="button" class="filter-pill' + (STATE.filmFilter === 'playable' ? ' is-active' : '') + '" data-film-filter="playable">' + esc(t('filterPlayable')) + ' (' + DATA.shortFilms.filter(function (x) { return x.videos.length; }).length + ')</button>' +
+        '<button type="button" class="filter-pill' + (STATE.filmFilter === 'playable' ? ' is-active' : '') + '" data-film-filter="playable">' + esc(t('filterPlayable')) + ' (' + DATA.shortFilms.filter(isPlayableItem).length + ')</button>' +
         '<button type="button" class="filter-pill' + (STATE.filmFilter === 'wip' ? ' is-active' : '') + '" data-film-filter="wip">' + esc(t('filterWip')) + '</button>' +
         '<input type="search" class="search-input" id="film-search" value="' + esc(STATE.filmQuery) + '" placeholder="' + esc(t('searchPlaceholder')) + '">' +
       '</div>' +
@@ -649,12 +654,13 @@
   function renderProjectCard(item) {
     var detailHref = item.wip ? null : (item.type === 'work' ? '#/work/' + item.id : '#/film/' + item.id);
     var hasVideo = item.videos && item.videos.length > 0;
+    var hasExtVideo = !hasVideo && !!item.externalVideoUrl;
     var syn = (STATE.lang === 'en' && item.synopsisEn) ? item.synopsisEn : item.synopsisTr;
     var snippet = syn.length > 155 ? syn.slice(0, 152).trim() + '…' : syn;
 
     var posterHtml = '';
     if (item.wip || !item.poster) {
-      var slateTag = item.wip ? t('wipBadge') : (item.genre || t('noVideoBadge'));
+      var slateTag = item.wip ? t('wipBadge') : (hasExtVideo ? t('extVideoBadge') : (item.genre || t('noVideoBadge')));
       posterHtml = '<div class="wip-slate">' +
         '<span class="wip-slate-tag">' + esc(slateTag) + '</span>' +
         '<span class="wip-slate-name">' + esc(item.title) + '</span>' +
@@ -662,12 +668,24 @@
     } else {
       posterHtml = '<img src="' + esc(item.poster) + '" alt="' + esc(item.title) + '" loading="lazy">' +
         (item.length ? '<span class="duration-pill">' + esc(item.length) + '</span>' : '') +
-        (hasVideo ? '<span class="play-badge-overlay">▶</span>' : '');
+        ((hasVideo || hasExtVideo) ? '<span class="play-badge-overlay">▶</span>' : '');
     }
 
     var posterWrap = detailHref
       ? '<a class="media-card-poster" href="' + detailHref + '">' + posterHtml + '</a>'
       : '<div class="media-card-poster">' + posterHtml + '</div>';
+
+    var statusBadgeHtml = hasVideo
+      ? '<span class="badge badge-hd">' + esc(t('playableBadge')) + (item.videos.length > 1 ? ' ×' + item.videos.length : '') + '</span>'
+      : (hasExtVideo
+        ? '<span class="badge badge-olive">' + esc(t('extVideoBadge')) + '</span>'
+        : (item.wip ? '<span class="badge badge-red">' + esc(t('wipBadge')) + '</span>' : '<span class="badge">' + esc(t('noVideoBadge')) + '</span>'));
+
+    var actionBtnHtml = hasVideo
+      ? '<button type="button" class="btn btn-play btn-sm" data-play-video="' + esc(item.videos[0].src) + '" data-play-title="' + esc(item.title) + '">' + esc(t('watch')) + '</button>'
+      : (hasExtVideo
+        ? '<a class="btn btn-play btn-sm" href="' + esc(item.externalVideoUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('extVideoBtn')) + ' ↗</a>'
+        : '<span></span>');
 
     return '<article class="media-card">' +
       '<div class="media-card-ribbon ' + (item.type === 'work' ? 'media-card-ribbon--blue' : 'media-card-ribbon--gold') + '">' +
@@ -678,12 +696,12 @@
       '<div class="media-card-body">' +
         '<div class="media-meta-row">' +
           (item.genre ? '<span class="badge badge-olive">' + esc(item.genre) + '</span>' : '') +
-          (hasVideo ? '<span class="badge badge-hd">' + esc(t('playableBadge')) + (item.videos.length > 1 ? ' ×' + item.videos.length : '') + '</span>' : (item.wip ? '<span class="badge badge-red">' + esc(t('wipBadge')) + '</span>' : '<span class="badge">' + esc(t('noVideoBadge')) + '</span>')) +
+          statusBadgeHtml +
         '</div>' +
         (item.director ? '<div style="font-size:12.5px;color:var(--text-muted)"><strong>' + esc(t('director')) + ':</strong> ' + esc(item.director) + '</div>' : '') +
         (snippet ? '<p class="media-desc">' + esc(snippet) + '</p>' : '') +
         '<div class="media-card-footer">' +
-          (hasVideo ? '<button type="button" class="btn btn-play btn-sm" data-play-video="' + esc(item.videos[0].src) + '" data-play-title="' + esc(item.title) + '">' + esc(t('watch')) + '</button>' : '<span></span>') +
+          actionBtnHtml +
           (detailHref ? '<a class="btn btn-ghost btn-sm" href="' + detailHref + '">' + esc(t('projectPage')) + '</a>' : '') +
         '</div>' +
       '</div>' +
@@ -778,6 +796,7 @@
               (item.director ? '<tr><th>' + esc(t('director')) + '</th><td>' + item.director.split(/\s*[/,]\s*/).map(renderPersonLine).join(', ') + '</td></tr>' : '') +
             '</table>' +
             (item.pdfBreakdown ? '<div style="margin-top:12px"><a class="btn btn-olive btn-sm" href="' + esc(item.pdfBreakdown) + '" target="_blank" rel="noopener">📄 ' + esc(t('pdfBreakdown')) + '</a></div>' : '') +
+            (item.externalVideoUrl && (!item.videos || !item.videos.length) ? '<div style="margin-top:12px"><a class="btn btn-play btn-sm" href="' + esc(item.externalVideoUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('extVideoBtn')) + ' ↗</a></div>' : '') +
             (item.externalUrl ? '<div style="margin-top:8px"><a class="btn btn-ghost btn-sm" href="' + esc(item.externalUrl) + '" target="_blank" rel="noopener">' + esc(t('extSite')) + ' ↗</a></div>' : '') +
           '</div>' +
         '</aside>' +

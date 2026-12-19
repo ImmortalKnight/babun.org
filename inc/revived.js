@@ -130,7 +130,6 @@
       modalVideo.appendChild(tr);
     });
 
-    // Ensure all tracks start disabled (off by default)
     for (var i = 0; i < modalVideo.textTracks.length; i++) {
       modalVideo.textTracks[i].mode = 'disabled';
     }
